@@ -1,0 +1,422 @@
+German	Vietnamese	Source_or_Reason
+Form	dạng	Established Vietnamese university algebra terminology (Hoàng Xuân Sính, Nguyễn Hữu Việt Hưng) and vi-current reference
+Formensystem	hệ dạng	Established Vietnamese invariant-theory terminology (vi-current reference)
+Grundform	dạng cơ sở	Established Vietnamese invariant-theory terminology (vi-current reference)
+binäre Form	dạng hai biến	Standard Vietnamese algebra terminology (vi-current reference)
+ternäre Form	dạng ba biến	Standard Vietnamese algebra terminology (vi-current reference)
+biquadratische Form	dạng bậc bốn	Standard Vietnamese algebra terminology (vi-current reference)
+kubische Form	dạng bậc ba	Standard Vietnamese algebra terminology (vi-current reference)
+quadratische Form	dạng toàn phương	Established Vietnamese university algebra terminology
+Linearform	dạng tuyến tính	Established Vietnamese university algebra terminology
+Invariante	bất biến	Established Vietnamese university algebra terminology
+Kovariante	hiệp biến	Established Vietnamese tensor and invariant-theory terminology (vi-current reference)
+Kontravariante	phản biến	Established Vietnamese tensor and invariant-theory terminology (vi-current reference)
+Zwischenform	dạng trung gian	Literal and standard rendering in invariant theory
+Kombinante	dạng tổ hợp	Chosen for classical invariant-theory Combinante; consistent with dạng
+relativ vollständiges System	hệ đầy đủ tương đối	Standard Vietnamese translation (vi-current reference)
+absolut vollständiges System	hệ đầy đủ tuyệt đối	Standard Vietnamese translation (vi-current reference)
+Faltung	phép co	Chosen Vietnamese invariant-theory term for symbolic folding/contraction (vi-current reference)
+Faltungsprozeß	quá trình co	Derived consistently from Faltung = phép co (vi-current reference)
+Grundfaltung	phép co cơ bản	Derived consistently from Faltung = phép co (vi-current reference)
+Überschiebung	phép hợp trượt	Chosen pure-Vietnamese term for invariant-theoretic transvection (German Über-schiebung); avoids foreign loanword
+Formenreihe	dãy dạng	Consistent with Form = dạng and Reihe = dãy (vi-current reference)
+Reduzent	bộ quy giản	Consistent Vietnamese invariant-theory rendering (vi-current reference)
+doppelte Reduktion	quy giản kép	Consistent Vietnamese rendering (vi-current reference)
+Reduktion	sự quy giản	Standard Vietnamese algebra terminology (phép quy giản when denoting an operation)
+reduzibel	khả quy	Established Vietnamese university algebra terminology
+irreduzibel	bất khả quy	Established Vietnamese university algebra terminology
+absolut irreduzibel	bất khả quy tuyệt đối	Established Vietnamese university algebra terminology
+vollständig reduzibel	khả quy hoàn toàn	Established Vietnamese representation-theory terminology
+Polare	cực	Standard Vietnamese algebraic geometry/invariant-theory term (dạng cực for Polarform)
+Polarisation	phép lấy cực	Standard Vietnamese algebraic geometry/invariant-theory term
+Symbolreihe	dãy ký hiệu	Direct mathematical Vietnamese rendering
+symbolisches Produkt	tích ký hiệu	Direct mathematical Vietnamese rendering (vi-current reference)
+Bildung	dạng tạo thành	In invariant theory for a constructed invariant/covariant (vi-current reference); sự xây dựng when denoting the process
+Ordnung (in Invariantentheorie / Gruppe)	cấp	Established Vietnamese terminology for order of a group or dimension in coefficients (vi-current reference)
+Ordnung (in Zahlentheorie / Algebren)	trật tự	Established Vietnamese algebraic number-theory terminology for an order (subring) in a number field or algebra
+Hauptordnung	trật tự chính	Derived consistently from Ordnung = trật tự
+Maximalordnung	trật tự cực đại	Established Vietnamese terminology for maximal order
+Grad	bậc	Established Vietnamese university algebra terminology
+Dimension	chiều	Established Vietnamese university algebra terminology
+Höchstdimension	chiều cực đại	Derived consistently from Dimension = chiều
+Rang	hạng	Established Vietnamese university linear algebra terminology
+Index	chỉ số	Established Vietnamese university algebra terminology
+Exponent	số mũ	Established Vietnamese university algebra terminology
+Stufe	tầng	Distinguished cleanly from Grad = bậc and Ordnung = cấp
+Körper	trường	Established Vietnamese university algebra terminology
+Grundkörper	trường cơ sở	Established Vietnamese university algebra terminology
+Erweiterungskörper	trường mở rộng	Established Vietnamese university algebra terminology
+Unterkörper	trường con	Established Vietnamese university algebra terminology
+Teilkörper	trường con	Established Vietnamese university algebra terminology
+Zahlkörper	trường số	Established Vietnamese algebraic number-theory terminology
+algebraischer Zahlkörper	trường số đại số	Established Vietnamese algebraic number-theory terminology
+Funktionenkörper	trường hàm	Established Vietnamese algebraic geometry/algebra terminology
+rationaler Funktionenkörper	trường hàm hữu tỷ	Established Vietnamese algebra terminology
+Quotientenkörper	trường các thương	Established Vietnamese university algebra terminology
+Zerfällungskörper	trường phân rã	Established Vietnamese university algebra terminology (splitting field)
+Galoisscher Körper	trường Galois	Established Vietnamese university algebra terminology
+relativ-galoisscher Zahlkörper	trường số Galois tương đối	Established Vietnamese algebraic number-theory terminology
+Automorphismenkörper	trường tự đẳng cấu	Derived consistently from Automorphismus = tự đẳng cấu
+Invariantenkörper	trường bất biến	Derived consistently from Invariante = bất biến
+Restklassenkörper	trường lớp thặng dư	Derived consistently from Restklasse = lớp thặng dư
+Ring	vành	Established Vietnamese university algebra terminology
+Ringbereich	miền vành	Preserves Noether's 1921 historical distinction between Ringbereich and Ring
+Unterring	vành con	Established Vietnamese university algebra terminology
+Erweiterungsring	vành mở rộng	Established Vietnamese university algebra terminology
+Restklassenring	vành lớp thặng dư	Distinguished from Quotientenring = vành thương; consistent with Restklasse = lớp thặng dư
+Quotientenring	vành thương	Established Vietnamese university algebra terminology
+Polynombereich	miền đa thức	Derived consistently from Polynom = đa thức and Bereich = miền
+Integritätsbereich	miền nguyên	Established Vietnamese university algebra terminology
+Koeffizientenbereich	miền hệ số	Derived consistently from Koeffizient = hệ số and Bereich = miền
+Bereich	miền	Standard Vietnamese mathematical rendering of Bereich
+Maximalbereich	miền cực đại	Derived consistently from Bereich = miền
+Gattungsbereich	miền chủng loại	Chosen for Kronecker's Gattungsbereich to avoid collision with Geschlecht = giống
+Matrizenring	vành ma trận	Established Vietnamese university algebra terminology
+Gruppenring	vành nhóm	Established Vietnamese representation-theory terminology
+Automorphismenring	vành tự đẳng cấu	Derived consistently from Automorphismus = tự đẳng cấu
+Endomorphismenring	vành tự đồng cấu	Derived consistently from Endomorphismus = tự đồng cấu
+Ideal	iđêan	Established Vietnamese university algebra orthography (Hoàng Xuân Sính, Nguyễn Hữu Việt Hưng, Ngô Việt Trung)
+Idealtheorie	lý thuyết iđêan	Derived consistently from Ideal = iđêan
+Primideal	iđêan nguyên tố	Established Vietnamese commutative algebra terminology
+Primärideal	iđêan sơ cấp	Established Vietnamese commutative algebra terminology
+Hauptideal	iđêan chính	Established Vietnamese university algebra terminology
+Einheitsideal	iđêan đơn vị	Established Vietnamese university algebra terminology
+Nullideal	iđêan không	Established Vietnamese university algebra terminology
+Grundideal	iđêan cơ sở	Derived consistently from Ideal = iđêan
+Diskriminantenideal	iđêan biệt thức	Derived consistently from Diskriminante = biệt thức
+Linksideal	iđêan trái	Established Vietnamese noncommutative algebra terminology
+Rechtsideal	iđêan phải	Established Vietnamese noncommutative algebra terminology
+zweiseitiges Ideal	iđêan hai phía	Established Vietnamese noncommutative algebra terminology
+Idealklasse	lớp iđêan	Established Vietnamese algebraic number-theory terminology
+Idealbasis	cơ sở iđêan	Derived consistently from Ideal = iđêan and Basis = cơ sở
+Idealquotient	thương iđêan	Established Vietnamese commutative algebra terminology
+Idealdifferentiation	phép vi phân iđêan	Direct mathematical Vietnamese rendering
+Modul	môđun	Established Vietnamese university algebra orthography and vi-current reference
+Modulbasis	cơ sở môđun	Derived consistently from Modul = môđun and Basis = cơ sở
+Grundmodul	môđun cơ sở	Derived consistently from Modul = môđun
+Linksmodul	môđun trái	Established Vietnamese algebra terminology
+Rechtsmodul	môđun phải	Established Vietnamese algebra terminology
+Doppelmodul	song môđun	Established Vietnamese algebra terminology (bimodule)
+Darstellungsmodul	môđun biểu diễn	Established Vietnamese representation-theory terminology
+Operatorenbereich	miền toán tử	Derived consistently from Operator = toán tử and Bereich = miền
+Operator	toán tử	Established Vietnamese university mathematics terminology
+Teiler	ước	Established Vietnamese university algebra terminology
+Vielfaches	bội	Established Vietnamese university algebra terminology
+größter gemeinsamer Teiler	ước chung lớn nhất	Established Vietnamese mathematics terminology
+kleinstes gemeinsames Vielfaches	bội chung nhỏ nhất	Established Vietnamese mathematics terminology
+Elementarteiler	ước sơ cấp	Established Vietnamese linear algebra terminology
+Elementarteilerform	dạng ước sơ cấp	Derived consistently from Elementarteiler = ước sơ cấp
+Nullteiler	ước của không	Established Vietnamese university algebra terminology
+Teilerkettensatz	định lý dây chuyền ước	Faithful to Noether's divisor-chain-theorem terminology
+Vielfachenkettensatz	định lý dây chuyền bội	Faithful to Noether's multiple-chain-theorem terminology
+Endlichkeitsbedingung	điều kiện hữu hạn	Direct Vietnamese mathematical rendering
+Endlichkeitssatz	định lý hữu hạn	Standard Vietnamese algebra terminology
+Kompositionsreihe	dãy hợp thành	Established Vietnamese group/module theory terminology
+Hauptreihe	dãy chính	Established Vietnamese group theory terminology
+Komponente	thành phần	Established Vietnamese commutative algebra terminology
+isoliertes Primärideal	iđêan sơ cấp cô lập	Established Vietnamese commutative algebra terminology
+eingebettetes Primärideal	iđêan sơ cấp nhúng	Established Vietnamese commutative algebra terminology
+Durchschnitt	giao	Established Vietnamese set/algebra terminology
+Radikal	căn	Established Vietnamese commutative/noncommutative algebra terminology
+ganz abgeschlossen	đóng nguyên	Established Vietnamese commutative algebra terminology
+ganze Abgeschlossenheit	tính đóng nguyên	Established Vietnamese commutative algebra terminology
+Abgeschlossenheit	tính đóng	Established Vietnamese algebra terminology
+Basis	cơ sở	Established Vietnamese university algebra terminology
+Minimalbasis	cơ sở cực tiểu	Established Vietnamese university algebra terminology
+Rationalbasis	cơ sở hữu tỷ	Derived consistently from Basis = cơ sở
+Integritätsbasis	cơ sở nguyên	Established Vietnamese algebraic number-theory terminology
+Normalbasis	cơ sở chuẩn tắc	Established Vietnamese Galois-theory terminology
+Involutionsbasis	cơ sở đối hợp	Derived consistently from Involution = đối hợp and Basis = cơ sở
+Involutionsform	dạng đối hợp	Derived consistently from Involution = đối hợp and Form = dạng
+Adjunktion	phép ghép thêm	Established Vietnamese field-theory terminology
+Unbestimmte	bất định	Established Vietnamese algebra terminology (indeterminate, distinct from Variable = biến)
+Veränderliche	biến số	Standard Vietnamese mathematics terminology
+Variable	biến	Standard Vietnamese mathematics terminology
+Polynom	đa thức	Established Vietnamese mathematics terminology
+Primfunktion	hàm nguyên tố	Direct rendering of Noether's Primfunktion (irreducible polynomial/function)
+Linearfaktor	nhân tử tuyến tính	Established Vietnamese algebra terminology
+Nullstelle	không điểm	Established Vietnamese algebraic geometry/commutative algebra terminology (distinct from Lösung = nghiệm)
+Nullstellensatz	định lý không điểm	Established Vietnamese algebraic geometry terminology
+Eliminationstheorie	lý thuyết khử	Established Vietnamese algebra terminology
+Resultante	kết thức	Established Vietnamese algebra terminology
+Diskriminante	biệt thức	Established Vietnamese algebra terminology
+Differente	điferent	Vietnamese phonetic loanword for Dedekind's Differente (parallel to iđêan, môđun); avoids confusion with Differenz = hiệu
+Multiplizität	số bội	Distinguished cleanly from Vielfaches = bội
+Defekt	số khuyết	Standard Vietnamese algebraic geometry/linear algebra term
+Transzendenzgrad	bậc siêu việt	Established Vietnamese field-theory terminology
+Charakteristik	đặc số	Established Vietnamese university algebra terminology
+Norm	chuẩn	Established Vietnamese algebra and number-theory terminology
+Spur	vết	Established Vietnamese linear algebra and field-theory terminology
+Einheit	đơn vị	Established Vietnamese algebra terminology
+Einheitselement	phần tử đơn vị	Established Vietnamese university algebra terminology
+Einheitswurzel	căn của đơn vị	Established Vietnamese algebra terminology
+Restklasse	lớp thặng dư	Established Vietnamese algebra and number-theory terminology
+Restgruppe	nhóm thương	Standard Vietnamese group-theory rendering (nhóm lớp thặng dư when emphasizing residue classes)
+Faktorgruppe	nhóm thương	Established Vietnamese university algebra terminology
+Normalteiler	nhóm con chuẩn tắc	Established Vietnamese university algebra terminology
+Untergruppe	nhóm con	Established Vietnamese university algebra terminology
+Abelsche Gruppe	nhóm Abel	Established Vietnamese university algebra terminology
+zyklische Gruppe	nhóm xyclic	Established Vietnamese university algebra terminology
+Gruppe	nhóm	Established Vietnamese university algebra terminology
+Gruppencharakter	đặc trưng nhóm	Established Vietnamese representation-theory terminology
+Charakter	đặc trưng	Established Vietnamese representation-theory terminology
+Darstellung	biểu diễn	Established Vietnamese representation-theory terminology
+Darstellungstheorie	lý thuyết biểu diễn	Established Vietnamese representation-theory terminology
+Darstellungsklasse	lớp biểu diễn	Derived consistently from Darstellung = biểu diễn and Klasse = lớp
+hyperkomplexes System	hệ siêu phức	Standard Vietnamese rendering of classical hypercomplex system
+hyperkomplexe Größe	đại lượng siêu phức	Standard Vietnamese rendering of classical hypercomplex quantity
+Algebra	đại số	Established Vietnamese university algebra terminology
+Divisionsalgebra	đại số chia	Established Vietnamese university algebra terminology
+einfache Algebra	đại số đơn	Established Vietnamese university algebra terminology
+halbeinfach	nửa đơn	Established Vietnamese university algebra terminology
+Zentrum	tâm	Established Vietnamese university algebra terminology
+verschränktes Produkt	tích chéo	Established Vietnamese algebra terminology (crossed product)
+Faktorensystem	hệ nhân tử	Established Vietnamese cohomology/algebra terminology (factor system)
+Hauptgeschlechtssatz	định lý giống chính	Established Vietnamese algebraic number-theory terminology (principal genus theorem)
+Verzweigung	sự phân nhánh	Established Vietnamese algebraic number-theory terminology (ramification)
+höhere Verzweigung	phân nhánh bậc cao	Established Vietnamese algebraic number-theory terminology
+Isomorphismus	đẳng cấu	Established Vietnamese university algebra terminology
+Isomorphie	tính đẳng cấu	Distinguished from Isomorphismus = đẳng cấu
+Homomorphismus	đồng cấu	Established Vietnamese university algebra terminology
+Homomorphie	tính đồng cấu	Distinguished from Homomorphismus = đồng cấu
+Automorphismus	tự đẳng cấu	Established Vietnamese university algebra terminology
+Endomorphismus	tự đồng cấu	Established Vietnamese university algebra terminology
+Abbildung	ánh xạ	Established Vietnamese university mathematics terminology
+Zuordnung	phép tương ứng	Standard Vietnamese mathematics terminology
+Äquivalenz	sự tương đương	Established Vietnamese mathematics terminology
+zerlegbar	phân tích được	Standard Vietnamese algebra terminology (decomposable)
+unzerlegbar	không phân tích được	Standard Vietnamese algebra terminology (indecomposable)
+Zerlegung	sự phân tích	Standard Vietnamese algebra terminology (phép phân tích when denoting an operation)
+Variationsproblem	bài toán biến phân	Established Vietnamese calculus-of-variations terminology
+Variationsrechnung	phép tính biến phân	Established Vietnamese calculus-of-variations terminology
+Differentialausdruck	biểu thức vi phân	Established Vietnamese analysis/geometry terminology
+Differentialinvariante	bất biến vi phân	Established Vietnamese differential-geometry terminology
+Differentialgleichung	phương trình vi phân	Established Vietnamese mathematics terminology
+Divergenzrelation	hệ thức phân kỳ	Established Vietnamese mathematical-physics terminology
+kontinuierliche Gruppe	nhóm liên tục	Established Vietnamese Lie-theory terminology
+infinitesimale Transformation	phép biến đổi vô cùng bé	Established Vietnamese Lie-theory terminology
+Normalform	dạng chuẩn tắc	Established Vietnamese algebra/analysis terminology
+Ableitung	đạo hàm	Established Vietnamese analysis terminology
+Stelle	chỗ	Established Vietnamese algebraic function/number-field term for place/valuation; vị trí in non-technical prose
+Spezialisierung	sự chuyên biệt hóa	Established Vietnamese algebraic geometry/commutative algebra terminology
+Wohlordnung	thứ tự tốt	Established Vietnamese set-theory terminology (sự sắp thứ tự tốt for well-ordering process)
+Potenzprodukt	tích lũy thừa	Direct Vietnamese mathematical rendering
+Reihenentwicklung	khai triển chuỗi	Established Vietnamese analysis/algebra terminology
+Determinante	định thức	Established Vietnamese linear algebra terminology
+Matrix	ma trận	Established Vietnamese linear algebra terminology
+Matrizenprodukt	tích ma trận	Established Vietnamese linear algebra terminology
+Satz	Định lý	Established Vietnamese mathematics terminology (định lý in running text)
+Hauptsatz	Định lý chính	Established Vietnamese mathematics terminology
+Hilfssatz	Bổ đề	Established Vietnamese mathematics terminology
+Folgerung	Hệ quả	Established Vietnamese mathematics terminology
+Zusatz	Bổ sung	Established Vietnamese mathematics terminology
+Beweis	Chứng minh	Established Vietnamese mathematics terminology
+Definition	Định nghĩa	Established Vietnamese mathematics terminology
+Bemerkung	Nhận xét	Established Vietnamese mathematics terminology
+Anmerkung	Chú thích	Standard Vietnamese scholarly terminology
+Beispiel	Ví dụ	Established Vietnamese mathematics terminology
+Einleitung	Mở đầu	Standard Vietnamese scholarly terminology
+Voraussetzung	giả thiết	Established Vietnamese mathematics terminology
+Behauptung	khẳng định	Established Vietnamese mathematics terminology
+Umkehrung	định lý đảo	Established Vietnamese mathematics terminology (mệnh đề đảo for converse proposition)
+Eindeutigkeit	tính duy nhất	Established Vietnamese mathematics terminology
+Existenz	sự tồn tại	Established Vietnamese mathematics terminology
+Axiom	tiên đề	Established Vietnamese mathematics terminology
+Bibliographie	Thư mục	Standard Vietnamese scholarly terminology
+Kurzmitteilung	Thông báo ngắn	Standard Vietnamese scholarly terminology
+Buchbesprechung	Điểm sách	Standard Vietnamese scholarly terminology
+kogredient	đồng biến đổi	Standard Vietnamese invariant-theory term; distinct from Kovariante = hiệp biến
+kontragredient	phản biến đổi	Standard Vietnamese invariant-theory term; distinct from Kontravariante = phản biến
+Übertragungsprinzip	nguyên lý chuyển giao	Standard Vietnamese rendering of Clebsch's transfer principle
+Anfangsform	dạng đầu	Consistent across P01 and P02 for initial form of a Formenreihe
+Schlußform	dạng cuối	Consistent across P01 and P02 for terminal form of a Formenreihe
+Gesamtformenreihe	toàn bộ dãy dạng	Consistent across P01 and P02 for entire Formenreihe
+zerfallende Form	dạng phân rã	Consistent Vietnamese rendering of reducible/splitting form
+automorphe Form	dạng tự đẳng cấu	Consistent Vietnamese rendering (P01, P02)
+simultanes System	hệ đồng thời	Consistent Vietnamese invariant-theory rendering (P01, P02)
+Funktionaldeterminante	định thức hàm	Established Vietnamese analysis/invariant-theory term (Jacobian)
+Klammerfaktor	nhân tử ngoặc	Standard invariant-theory rendering of bracket factor
+Ränderung	phép viền	Standard Vietnamese matrix/determinant term (bordering)
+Hilfsvariable	biến phụ	Standard Vietnamese mathematics term (auxiliary variable)
+ganze rationale Funktion	hàm hữu tỷ nguyên	Standard Vietnamese classical algebra rendering
+Grundsystem	hệ cơ sở	Consistent with Grundform = dạng cơ sở
+Produktsatz	định lý tích	Standard Vietnamese algebra rendering
+Identitätssatz	định lý đồng nhất thức	Standard Vietnamese algebra rendering
+Nachbemerkung	Nhận xét bổ sung	Consistent scholarly heading rendering
+Elementarkovariante	hiệp biến sơ cấp	Consistent with Kovariante = hiệp biến
+Ableitung (einer Formel / Herleitung)	sự suy dẫn	Contextual distinction from Ableitung (Differential) = đạo hàm
+a. a. O.	tài liệu đã dẫn	Standard Vietnamese scholarly citation abbreviation (loc. cit.)
+modulo	modulo	Standard international Latin mathematical term used in Vietnamese texts (keep mod when German uses mod)
+dualistisch	đối ngẫu	Standard Vietnamese algebra/projective-geometry terminology
+Syzygie	syzygy	Standard international algebra term in Vietnamese commutative algebra
+Teilsystem	hệ con	Consistent with System = hệ
+Glied	số hạng	Standard Vietnamese mathematics rendering for term of a sum/sequence
+Reduktionsformel	công thức quy giản	Derived consistently from Reduktion = sự quy giản
+höhere Form	dạng cao hơn	Consistent invariant-theory ordering term in P01-P02 (distinct from higher Grad = bậc)
+Zerfallen	sự phân rã	Consistent with zerfallende Form = dạng phân rã
+Zwischenkörper	trường trung gian	Established Vietnamese Galois/field-theory terminology
+Fundamentalsystem	hệ cơ bản	Standard Vietnamese algebra/differential-equations terminology
+Basissatz	định lý cơ sở	Established Vietnamese commutative algebra terminology (Hilbert basis theorem)
+Parameterdarstellung	biểu diễn tham số	Established Vietnamese mathematics terminology
+Ganzzahligkeit	tính nguyên	Standard Vietnamese algebra/number-theory terminology
+teilerfremd	nguyên tố cùng nhau	Established Vietnamese algebra/number-theory terminology
+Substitution	phép thế	Established Vietnamese mathematics terminology
+Funktionalmatrix	ma trận hàm	Standard Vietnamese analysis/algebra terminology (Jacobian matrix)
+isobar	đẳng trọng	Standard Vietnamese invariant-theory/algebra terminology
+reduzierte Darstellung	biểu diễn tối giản	Consistent rendering for reduced representation of rational functions
+typische Darstellung	biểu diễn điển hình	Consistent rendering in invariant theory and rational functions
+Irreduzibilitätssatz	định lý bất khả quy	Established Vietnamese field-theory terminology (Hilbert irreducibility theorem)
+Diedergruppe	nhóm nhị diện	Established Vietnamese group-theory terminology
+metazyklische Gruppe	nhóm metaxyclic	Standard Vietnamese group-theory terminology
+lineargebrochene Transformation	phép biến đổi phân tuyến tính	Established Vietnamese complex-analysis/algebra terminology
+symmetrische Elementarfunktion	hàm đối xứng sơ cấp	Established Vietnamese algebra terminology
+relativ-ganzer Bereich	miền nguyên tương đối	Distinguished cleanly from Integritätsbereich = miền nguyên in P06
+Fundamentalpunkt	điểm cơ bản	Established Vietnamese algebraic-geometry terminology (base point)
+Funktional	phiếm hàm	Established Vietnamese analysis/algebra terminology
+Funktionalbereich	miền phiếm hàm	Derived consistently from Funktional = phiếm hàm and Bereich = miền
+Modulbereich	miền môđun	Derived consistently from Modul = môđun and Bereich = miền
+ganze algebraische Funktion	hàm đại số nguyên	Established Vietnamese algebraic-function terminology
+algebraisch-ganze Funktion	hàm nguyên đại số	Consistent Vietnamese rendering
+algebraisch-ganz abgeschlossen	đóng nguyên đại số	Derived consistently from ganz abgeschlossen = đóng nguyên
+algebraisch-gebrochene Zahl	số đại số phân	Standard Vietnamese rendering distinguishing fractional algebraic numbers from integers
+ganzzahliges Polynom	đa thức hệ số nguyên	Established Vietnamese algebra terminology
+Durchschnittsbildung	phép lấy giao	Derived consistently from Durchschnitt = giao
+primitives Element	phần tử nguyên thủy	Established Vietnamese field-theory terminology
+ganze transzendente Zahl	số siêu việt nguyên	Consistent rendering for Noether's Paper 9 title and terminology
+rational unabhängig	độc lập hữu tỷ	Established Vietnamese field-theory terminology
+Induktionsschluß	suy luận quy nạp	Established Vietnamese proof terminology
+Divergenz	độ phân kỳ	Established Vietnamese vector-analysis/mathematical-physics terminology
+Lagrangescher Ausdruck	biểu thức Lagrange	Established Vietnamese calculus-of-variations terminology
+erstes Integral	tích phân đầu	Established Vietnamese differential-equations terminology
+Erhaltungssatz	định luật bảo toàn	Established Vietnamese mathematical-physics terminology
+Energiesatz	định lý năng lượng	Standard Vietnamese rendering in Noether's 1918 variational paper
+eigentliche Divergenzrelation	hệ thức phân kỳ thực sự	Derived consistently from Divergenzrelation = hệ thức phân kỳ
+uneigentliche Divergenzrelation	hệ thức phân kỳ không thực sự	Derived consistently from Divergenzrelation = hệ thức phân kỳ
+allgemeine Relativitätstheorie	thuyết tương đối tổng quát	Established Vietnamese physics terminology
+Verschiebungsgruppe	nhóm tịnh tiến	Established Vietnamese geometry/Lie-theory terminology
+induzierte Transformation	phép biến đổi cảm sinh	Established Vietnamese algebra/geometry terminology
+Randintegral	tích phân biên	Established Vietnamese calculus-of-variations terminology
+affektlose Gleichung	phương trình không suy giảm nhóm	Standard Vietnamese rendering for classical Galois equation without affect
+Einheitsmodul	môđun đơn vị	Consistent with Modul = môđun and Einheit = đơn vị (P17)
+Einheitsklasse	lớp đơn vị	Consistent with Klasse = lớp and Einheit = đơn vị (P17)
+Primmodul	môđun nguyên tố	Consistent with Primideal = iđêan nguyên tố and Modul = môđun
+einseitiger Modul	môđun một phía	Consistent with zweiseitig = hai phía
+zweiseitiger Modul	môđun hai phía	Consistent with zweiseitiges Ideal = iđêan hai phía
+total teilerfremd	nguyên tố cùng nhau toàn phần	Consistent with teilerfremd = nguyên tố cùng nhau (P17)
+echter Teiler	ước thực sự	Established Vietnamese algebra terminology (proper divisor)
+Kongruenz	đồng dư thức	Established Vietnamese number-theory/algebra terminology
+eineindeutige Zuordnung	phép tương ứng một-một	Established Vietnamese mathematics terminology
+Repräsentant	phần tử đại diện	Established Vietnamese algebra terminology
+Mächtigkeit	lực lượng	Established Vietnamese set-theory terminology (cardinality)
+Orthogonalitätsbedingungen	điều kiện trực giao	Established Vietnamese algebra/analysis terminology
+Differentialausdrücke	biểu thức vi phân	Plural form consistent with Differentialausdruck = biểu thức vi phân
+Differenzenausdruck	biểu thức sai phân	Established Vietnamese finite-difference terminology (P17)
+relativprim	nguyên tố tương đối	Distinguished from teilerfremd = nguyên tố cùng nhau in Noether's ideal theory (P19+)
+zugehöriges Primideal	iđêan nguyên tố liên kết	Established Vietnamese commutative algebra terminology (associated prime ideal)
+größtes primäres Ideal	iđêan sơ cấp lớn nhất	Consistent with Primärideal = iđêan sơ cấp
+relativprim-irreduzibel	bất khả quy nguyên tố tương đối	Derived consistently from relativprim and irreduzibel
+teilerfremd-irreduzibel	bất khả quy nguyên tố cùng nhau	Derived consistently from teilerfremd and irreduzibel
+Mannigfaltigkeit	đa tạp	Established Vietnamese algebraic geometry/topology terminology
+algebraisches Gebilde	hình đại số	Distinct from Mannigfaltigkeit = đa tạp
+Minimalresolvente	giải thức cực tiểu	Established Vietnamese commutative algebra/elimination-theory terminology
+unimodular	đơn môđula	Established Vietnamese linear/commutative algebra terminology
+Doppelbereich	miền kép	Consistent with Bereich = miền
+Basisdarstellung	biểu diễn theo cơ sở	Consistent with Basis = cơ sở and Darstellung = biểu diễn
+Produktdarstellung	biểu diễn dưới dạng tích	Consistent with Produkt = tích and Darstellung = biểu diễn
+vollkommener Körper	trường hoàn hảo	Established Vietnamese field-theory terminology (perfect field)
+unvollkommener Körper	trường không hoàn hảo	Established Vietnamese field-theory terminology (imperfect field)
+Primkörper	trường nguyên tố	Established Vietnamese field-theory terminology (prime field)
+Nullstellenkörper	trường không điểm	Derived consistently from Nullstelle = không điểm and Körper = trường
+Primärfunktion	hàm sơ cấp	Consistent with Primärideal = iđêan sơ cấp
+Resultantenform	dạng kết thức	Consistent with Resultante = kết thức and Form = dạng
+Zerlegungssatz	định lý phân tích	Consistent with Zerlegung = sự phân tích
+reduzierter Grad	bậc rút gọn	Established Vietnamese field-theory terminology
+Nullelement	phần tử không	Established Vietnamese algebra terminology
+Teilbereich	miền con	Consistent with Bereich = miền
+Korollar	Hệ quả	Established Vietnamese mathematics terminology
+Restklassensystem	hệ lớp thặng dư	Consistent with Restklasse = lớp thặng dư
+Doppelkettensatz	định lý dây chuyền kép	Consistent with Teilerkettensatz = định lý dây chuyền ước
+Teilerkette	dây chuyền ước	Consistent with Teilerkettensatz
+Vielfachenkette	dây chuyền bội	Consistent with Vielfachenkettensatz
+Hauptidealring	vành iđêan chính	Established Vietnamese commutative algebra terminology (PID)
+gebrochenes Ideal	iđêan phân	Established Vietnamese algebraic number-theory terminology (fractional ideal)
+Restklassenmodul	môđun lớp thặng dư	Consistent with Restklasse = lớp thặng dư and Modul = môđun
+Nullmodul	môđun không	Consistent with Nullideal = iđêan không
+Hauptmodul	môđun chính	Consistent with Hauptideal = iđêan chính
+Isomorphiesatz	định lý đẳng cấu	Established Vietnamese university algebra terminology
+echtes Vielfaches	bội thực sự	Consistent with echter Teiler = ước thực sự
+Vorbemerkung	Nhận xét mở đầu	Consistent with Bemerkung = Nhận xét
+Multiplikatorenbereich	miền phần tử nhân	Consistent with Bereich = miền
+einfaches Ideal	iđêan đơn	Consistent with Ideal = iđêan
+idempotentes Element	phần tử lũy đẳng	Established Vietnamese ring/algebra terminology
+nilpotent	lũy linh	Established Vietnamese ring/algebra terminology
+direkter Summand	hạng tử trực tiếp	Established Vietnamese module/algebra terminology
+direkt unzerlegbar	không phân tích trực tiếp được	Consistent with unzerlegbar = không phân tích được
+Untermodul	môđun con	Established Vietnamese algebra terminology
+Kompositionsfaktor	nhân tử hợp thành	Established Vietnamese group/module terminology
+Operatorisomorphismus	đẳng cấu toán tử	Consistent with Operator = toán tử and Isomorphismus = đẳng cấu
+Operatorhomomorphismus	đồng cấu toán tử	Consistent with Operator = toán tử and Homomorphismus = đồng cấu
+Ringisomorphismus	đẳng cấu vành	Consistent with Ring = vành and Isomorphismus = đẳng cấu
+Ringhomomorphismus	đồng cấu vành	Consistent with Ring = vành and Homomorphismus = đồng cấu
+Matrizeneinheit	đơn vị ma trận	Established Vietnamese noncommutative algebra terminology
+Einheitsmatrix	ma trận đơn vị	Established Vietnamese linear algebra terminology
+vollreduzibel	khả quy hoàn toàn	Consistent with vollständig reduzibel = khả quy hoàn toàn
+Linkseinheit	đơn vị trái	Consistent with Einheit = đơn vị
+Rechtseinheit	đơn vị phải	Consistent with Einheit = đơn vị
+innerer Automorphismus	tự đẳng cấu trong	Established Vietnamese algebra terminology
+Darstellungsring	vành biểu diễn	Consistent with Darstellung = biểu diễn and Ring = vành
+Einheitsoperator	toán tử đơn vị	Consistent with Operator = toán tử
+Nulloperator	toán tử không	Consistent with Operator = toán tử
+konjugiertes Element	phần tử liên hợp	Established Vietnamese algebra terminology
+Abspaltungskörper	trường tách nhân tử	P40; distinguished from separabler Körper (trường tách được) and Zerfällungskörper (trường phân rã)
+separabel	tách được	standard Vietnamese algebra terminology (P40-P43)
+inseparabel	không tách được	standard Vietnamese algebra terminology (P40-P43)
+Vereinigungskörper	trường hợp thành	P40; avoids ambiguity with trường hợp (case)
+Kompositum	trường hợp thành	P40, P44; standard Vietnamese field-theory usage
+Komplementärbasis	cơ sở bù	P40, P43, P44
+Komplementärmodul	môđun bù	P40, P43
+verschränkte Darstellung	biểu diễn chéo	P40, P44; parallel to verschränktes Produkt = tích chéo
+reziproke Darstellung	phản biểu diễn	P40, P44; consistent with P40-06
+reziprok isomorph	phản đẳng cấu	P40, P44; consistent with P40-06
+reziprok homomorph	phản đồng cấu	P44; parallel to phản đẳng cấu
+direkte Darstellung	biểu diễn trực tiếp	P40, P44
+Transformationsgröße	đại lượng biến đổi	P40
+Strahlklasse	lớp tia	P41; class field theory ray class
+Strahlklasseneinteilung	sự phân lớp tia	P41
+Zerlegungsgruppe	nhóm phân tích	P41-P42; parallel to Zerlegung = sự phân tích
+Zerlegungskörper	trường phân tích	P41-P42; distinguished from Zerfällungskörper = trường phân rã
+Trägheitskörper	trường quán tính	P41-P42; inertia field
+Normenrest	thặng dư chuẩn	P41-P42; norm residue
+Hauptgebiet	vùng chính	P42; maximal-order region, distinct from Bereich = miền
+Differentialquotient	thương vi phân	P36, P43
+Differenzenquotient	thương sai phân	P43
+Differenzenideal	iđêan sai phân	P43
+Verzweigungsideal	iđêan phân nhánh	P43
+Relativdifferente	điferent tương đối	P43
+Einbettungsring	vành nhúng	P43
+Erweiterungsmodul	môđun mở rộng	P43
+Verengungsmodul	môđun thu hẹp	P43
+Erweiterungsideal	iđêan mở rộng	P43
+Verengungsideal	iđêan thu hẹp	P43
+Fundamentalgleichung	phương trình cơ bản	P43
+Fundamentalform	dạng cơ bản	P43
+Supplementzahlen	các số bổ sung	P43
+Pseudomatrizeneinheit	đơn vị ma trận giả	P44; parallel to Matrizeneinheit = đơn vị ma trận
+doppeltisomorph	song đẳng cấu	P44; parallel to Doppelmodul = song môđun
+durchlaufendes Assoziativgesetz	luật kết hợp xuyên suốt	P44
+Hauptcharakter	đặc trưng chính	P44
+Fortsetzungssatz	định lý mở rộng	P44
+Quaternionenkörper	trường quaternion	P44
+Hauptgeschlecht	giống chính	P44; parallel to Hauptgeschlechtssatz = định lý giống chính
+Geschlechtergruppe	nhóm các giống	P44
+im Minimalen	trong cái cực tiểu	P44 (harmonized across P44-01 TOC, P44-21, P44-22; parallel to im Kleinen = trong cái nhỏ)
+Klassenkörpertheorie im Kleinen	lý thuyết trường lớp trong cái nhỏ	P44-22
+ambige Klasse	lớp lưỡng tính	P44-22
+Nebengruppe	lớp ghép	P44
+Multiplizitätsbedingung	điều kiện số bội	P45 (Kapferer-Noether)
+Schnittpunktmultiplizität	số bội giao điểm	P45
+Resultantenmultiplizität	số bội kết thức	P45
+gebrochen rationale Funktion	hàm hữu tỷ phân	P45
+volles Restsystem	hệ thặng dư đầy đủ	P45
+Primärkomponente	thành phần sơ cấp	P45
+Länge eines Ideals	độ dài của iđêan	P45

@@ -1,0 +1,6 @@
+57d1757b7d918f904cd629d64bef0b8581474d7a64e923b713f91ba6ee6200db  01-noether-vi-base.pdf
+082c4db57ad01599e9da3226834bf00746c052ae9345b6fd0db49f4ea3e0ec3b  02-noether-vi-base.tex
+e23714a16f552758f5d242f00091723f26b96f45801eb95b3ba82c78f1a8d8ef  03-noether-vi-base-sources.zip
+2d561fdd7e0fca2e2b1c41f4e8538866e726046a475007de81dc8ce81c4aa20a  04-noether-vi-emendations.pdf
+d5df8f8312ae766e0fad0e2e3a0fb739a6099ce4ccdf66395e4932ebf55ba79c  05-noether-vi-emendations.tex
+a42c377f9975e9f6288ae4763828f3fa7df9bbde3fa0cd3d1e876f210a3209cb  06-noether-vi-emendations-sources.zip

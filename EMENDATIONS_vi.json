@@ -1,0 +1,2734 @@
+{
+ "made": "17 December 2026, Gemini 4 Neon (Google) at extra high effort, session main",
+ "reversed_to_base_count": 231,
+ "skipped_german_prose_typos_count": 158,
+ "reversed_to_base": [
+  {
+   "uid": "P02-05",
+   "german_line": 1026,
+   "method": "auto",
+   "emended": "$(abc)a_x^3b_y^3c_z^3$",
+   "base": "$(abc)a_x^3b_y^3c^3$"
+  },
+  {
+   "uid": "P02-06",
+   "german_line": 1185,
+   "method": "auto",
+   "emended": "$a_\\vartheta^2$",
+   "base": "$a_j^2$"
+  },
+  {
+   "uid": "P02-08",
+   "german_line": 1588,
+   "method": "auto",
+   "emended": "u)^2]_{\\nu^2}\\,\\widehat{\\nu",
+   "base": "u)^2]_{\\nu}\\,\\widehat{\\nu"
+  },
+  {
+   "uid": "P02-08",
+   "german_line": 1589,
+   "method": "auto",
+   "emended": "u)^2]_{\\nu}\\,\\widehat{\\nu",
+   "base": "u)^2]\\,\\widehat{\\nu"
+  },
+  {
+   "uid": "P02-08",
+   "german_line": 1590,
+   "method": "auto",
+   "emended": "&\\quad-\\frac67u_x\\cdot[a_\\vartheta^2]_{\\nu^3}",
+   "base": "&\\quad-\\frac67u_x\\cdot[a_\\vartheta^2]_\\nu^3"
+  },
+  {
+   "uid": "P02-08",
+   "german_line": 1591,
+   "method": "auto",
+   "emended": "u)^2]_{\\nu^2}\\,\\widehat{\\nu",
+   "base": "u)^2]_{\\nu}\\,\\widehat{\\nu"
+  },
+  {
+   "uid": "P02-09",
+   "german_line": 1830,
+   "method": "auto",
+   "emended": "su)^4+\\nu\\cdot\\varrho",
+   "base": "su)+\\nu\\cdot\\varrho"
+  },
+  {
+   "uid": "P02-10",
+   "german_line": 1910,
+   "method": "auto",
+   "emended": "\\theta_\\eta^2H_\\vartheta^2&=[a_\\eta^2(aHu)^2]b^2+\\frac13[a_\\eta^4]_{\\widehat{bu^2}}-\\frac13H_\\nu^2(\\nu\\eta",
+   "base": "\\theta_n^2H_\\vartheta^2&=[a_\\eta^2(aHu)^2]b^2+\\frac13[a_\\eta^4]_{\\widehat{bu^2}}-\\frac13H_\\nu^2(\\nu\\eta"
+  },
+  {
+   "uid": "P02-11",
+   "german_line": 2173,
+   "method": "auto",
+   "emended": "$H_j(j\\eta x)^2$",
+   "base": "$Hj(j\\eta x)^2$"
+  },
+  {
+   "uid": "P02-11",
+   "german_line": 2215,
+   "method": "auto",
+   "emended": "\\text{C)}&(aHu)H_j&\\cdot&\\text{D)}&H_\\eta;\\",
+   "base": "\\text{C)}&(aHu)H_j&\\cdot&\\text{D)}&H_n;\\"
+  },
+  {
+   "uid": "P02-12",
+   "german_line": 2446,
+   "method": "auto",
+   "emended": "L,u)^4.",
+   "base": "L,u^4)."
+  },
+  {
+   "uid": "P02-12",
+   "german_line": 2461,
+   "method": "auto",
+   "emended": "}H^3.",
+   "base": "}H_3."
+  },
+  {
+   "uid": "P02-14",
+   "german_line": 2839,
+   "method": "auto",
+   "emended": "x)^2,s,u)",
+   "base": "x^2),s,u)"
+  },
+  {
+   "uid": "P02-14",
+   "german_line": 2884,
+   "method": "auto",
+   "emended": "$((\\vartheta \\nu x)^2,s,u)^4$",
+   "base": "$(\\vartheta \\nu x)^2,s,u)^4$"
+  },
+  {
+   "uid": "P02-15",
+   "german_line": 2939,
+   "method": "auto",
+   "emended": "((j\\nu",
+   "base": "(j\\nu"
+  },
+  {
+   "uid": "P02-15",
+   "german_line": 2947,
+   "method": "auto",
+   "emended": "((aHu)^2,s,u)^2",
+   "base": "(aHu)^2,s,u)^2"
+  },
+  {
+   "uid": "P02-15",
+   "german_line": 2963,
+   "method": "auto",
+   "emended": "$((j\\nu x)^3,s,u)^2$",
+   "base": "$((j\\nu x)^3,su)^2$"
+  },
+  {
+   "uid": "P02-15",
+   "german_line": 3051,
+   "method": "auto",
+   "emended": "(\\vartheta \\nu x)(\\widehat{\\vartheta\\nu}su)(\\widehat{\\vartheta'\\nu}su)",
+   "base": "(\\vartheta \\nu x)(\\widehat{\\vartheta\\nu}su)(\\widehat{\\vartheta'}\\nu su)"
+  },
+  {
+   "uid": "P02-15",
+   "german_line": 3092,
+   "method": "auto",
+   "emended": "b_{\\nu_1}^2,",
+   "base": "b_\\nu^2,"
+  },
+  {
+   "uid": "P02-18",
+   "german_line": 3504,
+   "method": "auto",
+   "emended": "\\mcell{(KHu)^2}",
+   "base": "\\mcell{(KHu)}"
+  },
+  {
+   "uid": "P02-18",
+   "german_line": 3549,
+   "method": "auto",
+   "emended": "Hu)^2,s,u)^2}",
+   "base": "Hu),s,u)^2}"
+  },
+  {
+   "uid": "P02-18",
+   "german_line": 3562,
+   "method": "auto",
+   "emended": "H_j,s,u)^3}",
+   "base": "H,s,u)^3}"
+  },
+  {
+   "uid": "P04-04",
+   "german_line": 3786,
+   "method": "auto",
+   "emended": "\\alpha^{(n)}x)&=(-1)^{n+1}\\pair{u}{x}(\\alpha^{(1)}\\cdots\\alpha^{(n)}).\\tag{15}",
+   "base": "\\alpha^{n}x)&=(-1)^{n+1}\\pair{u}{x}(\\alpha^{(1)}\\cdots\\alpha^{(n)}).\\tag{15}"
+  },
+  {
+   "uid": "P04-04",
+   "german_line": 3797,
+   "method": "auto",
+   "emended": "a^{(\\rho)}q_{n-\\rho+1});",
+   "base": "a^{(\\rho)}q_{n-\\rho-1});"
+  },
+  {
+   "uid": "P04-04",
+   "german_line": 3809,
+   "method": "auto",
+   "emended": "$(a^{(i)}\\mid x)(a^{(1)}\\cdots a^{(i-1)}a^{(i+1)}\\cdots a^{(\\rho)}q_{n-\\rho+1})$",
+   "base": "$(a^{(i)}\\mid x)(a^{(1)}\\cdots a^{(i-1)}a^{(i+1)}a^{(\\rho)}q_{n-\\rho+1})$"
+  },
+  {
+   "uid": "P04-04",
+   "german_line": 3820,
+   "method": "auto",
+   "emended": "\\rho=\\rho_1+\\rho_2+\\cdots+\\rho_k\\leqq",
+   "base": "\\rho=\\rho_1+\\rho_2+\\cdots\\rho_k\\leqq"
+  },
+  {
+   "uid": "P04-04",
+   "german_line": 3828,
+   "method": "auto",
+   "emended": "b^{(i-1)}b^{(i+1)}\\cdots b^{(\\rho_2)}A^{\\rho_1}\\cdots",
+   "base": "b^{(i-1)}b^{(i+1)}b^{(\\rho_2)}A^{\\rho_1}\\cdots"
+  },
+  {
+   "uid": "P04-04",
+   "german_line": 3830,
+   "method": "auto",
+   "emended": "&\\qquad+(-1)^{(\\rho_1+\\cdots+\\rho_{k-1})\\rho_k}\\sum_{i=1}^{\\rho_k}(-1)^{i+1}\\pair{k^{(i)}}{x}(k^{(1)}\\cdots",
+   "base": "&\\qquad+(-1)^{(\\rho_1+\\cdots\\rho_{k-1})\\rho_k}\\sum_{i=1}^{\\rho_k}(-1)^{i+1}\\pair{k^{(i)}}{x}(k^{(1)}\\cdots"
+  },
+  {
+   "uid": "P04-06",
+   "german_line": 4075,
+   "method": "auto",
+   "emended": "\\pair{A^\\sigma}{p_\\sigma}^{m-\\rho}\\pair{B^\\sigma}{p'_\\sigma}^{n-\\rho}.",
+   "base": "\\pair{A^\\sigma}{p_\\sigma}^{m-\\rho}\\pair{B^\\sigma}{p_\\sigma}^{n-\\rho}."
+  },
+  {
+   "uid": "P04-07",
+   "german_line": 4088,
+   "method": "auto",
+   "emended": "\\Pi\\pair{q_{n-\\sigma-\\lambda-\\alpha}A^\\sigma}{A_{n-\\sigma}p_{\\sigma-\\lambda-\\alpha}}.",
+   "base": "\\Pi\\pair{q_{n-\\sigma-\\lambda-\\alpha}A^\\sigma}{A_{n-\\sigma}p_{\\sigma-\\lambda}}."
+  },
+  {
+   "uid": "P04-08",
+   "german_line": 4155,
+   "method": "auto",
+   "emended": "q_{n-\\tau}}p_{\\tau-\\lambda}\\right),",
+   "base": "q_{n-\\tau}}p_{\\tau-\\lambda}\\right)."
+  },
+  {
+   "uid": "P04-08",
+   "german_line": 4156,
+   "method": "auto",
+   "emended": "\\lambda=1,2,\\ldots,\\tau,n-\\sigma).",
+   "base": "\\lambda=1,2,\\ldots\\sigma,n-\\tau)"
+  },
+  {
+   "uid": "P04-08",
+   "german_line": 4166,
+   "method": "auto",
+   "emended": "\\left(q_{n-\\sigma-\\lambda}\\frac{\\partial}{\\partial p_\\sigma}\\middle|\\frac{\\partial}{\\partial q_{n-\\tau}}p_{\\tau-\\lambda}\\right)\\varphi=0,",
+   "base": "\\left(q_{n-\\sigma-\\lambda}\\frac{\\partial}{\\partial p_\\sigma}\\middle|\\frac{\\partial}{q_{n-\\tau}}p_{\\tau-\\lambda}\\right)=0,"
+  },
+  {
+   "uid": "P04-11",
+   "german_line": 4422,
+   "method": "auto",
+   "emended": "=\\eps\\pair{sT^\\lambda}{S_\\lambda",
+   "base": "=\\eps\\pair{sT^\\lambda}{S^\\lambda"
+  },
+  {
+   "uid": "P06-04",
+   "german_line": 5101,
+   "method": "auto",
+   "emended": "H^*(\\xi)\\ne0,",
+   "base": "H(\\xi)\\ne0,"
+  },
+  {
+   "uid": "P06-04",
+   "german_line": 5105,
+   "method": "auto",
+   "emended": "H^*(\\xi)\\ne0,",
+   "base": "H(\\xi)\\ne0,"
+  },
+  {
+   "uid": "P06-06",
+   "german_line": 5279,
+   "method": "auto",
+   "emended": "(\\alpha+\\alpha_1+\\cdots+\\alpha_\\rho=i).",
+   "base": "(\\alpha+\\alpha_1+\\cdots+\\alpha_o=i)."
+  },
+  {
+   "uid": "P06-09",
+   "german_line": 5574,
+   "method": "auto",
+   "emended": "x_1^{i_0}(x_1x_2)^{i_1}(x_1x_2^2)^{i_2}\\cdots(x_1x_2^\\nu)^{i_\\nu}.",
+   "base": "x_1^{i_0}(x_1x_2)^{i_1}(x_1x_2)^{i_2}\\cdots(x_1x_2^\\nu)^{i_\\nu}."
+  },
+  {
+   "uid": "P09-09",
+   "german_line": 7593,
+   "method": "auto",
+   "emended": "\\mathfrak G_\\sigma:a_0+a_1(\\eta)+\\cdots+a_{\\sigma-1}(\\eta)+\\mathfrak",
+   "base": "G_\\sigma:a_0+a_1(\\eta)+\\cdots+a_{\\sigma-1}(\\eta)+\\mathfrak"
+  },
+  {
+   "uid": "P11-01",
+   "german_line": 7932,
+   "method": "auto",
+   "emended": "$\\lambda_1\\cdots\\lambda_r$",
+   "base": "$\\lambda_1\\cdot\\cdot\\lambda_r$"
+  },
+  {
+   "uid": "P11-01",
+   "german_line": 7938,
+   "method": "auto",
+   "emended": "$\\Omega(\\lambda_1\\ldots\\lambda_r)$",
+   "base": "$\\Omega(\\lambda_1..\\lambda_r)$"
+  },
+  {
+   "uid": "P11-01",
+   "german_line": 7938,
+   "method": "auto",
+   "emended": "$\\Omega(\\varphi_1(x),\\ldots,\\varphi_r(x))$",
+   "base": "$\\Omega(\\varphi_1(x),..,\\varphi_r(x))$"
+  },
+  {
+   "uid": "P11-03",
+   "german_line": 8015,
+   "method": "auto",
+   "emended": "\\textup{(9)}",
+   "base": "\\textup{(2)}"
+  },
+  {
+   "uid": "P12-01",
+   "german_line": 8140,
+   "method": "auto",
+   "emended": "x_{i_\\varrho}",
+   "base": "x_{t_\\varrho}"
+  },
+  {
+   "uid": "P12-01",
+   "german_line": 8255,
+   "method": "auto",
+   "emended": "\\(\\bdelta x\\)",
+   "base": "\\(\\delta x\\)"
+  },
+  {
+   "uid": "P12-02",
+   "german_line": 8359,
+   "method": "auto",
+   "emended": "=\\varkappa^\\varrho\\varphi_\\varrho^{(i)}\\!\\left(\\frac{dx}{dt}\\right).",
+   "base": "=\\varkappa\\varphi_\\varrho^{(i)}\\!\\left(\\frac{dx}{dt}\\right)."
+  },
+  {
+   "uid": "P12-02",
+   "german_line": 8479,
+   "method": "auto",
+   "emended": "\\([\\varOmega_2]\\)",
+   "base": "\\(]\\varOmega_2]\\)"
+  },
+  {
+   "uid": "P13-03",
+   "german_line": 8697,
+   "method": "auto",
+   "emended": "\\sum\\psi_i\\bd",
+   "base": "\\sum\\psi_i\\delta"
+  },
+  {
+   "uid": "P13-03",
+   "german_line": 8700,
+   "method": "auto",
+   "emended": "+\\cdots+(-1)^\\sigma",
+   "base": "+\\cdots+(-1^\\sigma)"
+  },
+  {
+   "uid": "P13-03",
+   "german_line": 8734,
+   "method": "auto",
+   "emended": "x_i}{d",
+   "base": "x}{d"
+  },
+  {
+   "uid": "P13-03",
+   "german_line": 8737,
+   "method": "auto",
+   "emended": "x_i=y_i\\\\",
+   "base": "x_i=y\\\\"
+  },
+  {
+   "uid": "P13-03",
+   "german_line": 8742,
+   "method": "auto",
+   "emended": "\\(a_1\\ldots a_\\varrho\\)",
+   "base": "\\(a_1\\ldots a_\\partial\\)"
+  },
+  {
+   "uid": "P13-04",
+   "german_line": 8774,
+   "method": "auto",
+   "emended": "\\(\\Div B^{(\\lambda)}=\\sum T_i\\bd u_i^{(\\lambda)}\\)",
+   "base": "\\(\\Div B^{(\\lambda)}=\\sum T_i\\delta u_i^{(\\lambda)}\\)"
+  },
+  {
+   "uid": "P13-04",
+   "german_line": 8839,
+   "method": "auto",
+   "emended": "u_i=v_i",
+   "base": "u_i=v"
+  },
+  {
+   "uid": "P13-05",
+   "german_line": 8929,
+   "method": "auto",
+   "emended": "y},\\cdots\\right)d",
+   "base": "x},\\cdots\\right)d"
+  },
+  {
+   "uid": "P13-06",
+   "german_line": 8999,
+   "method": "auto",
+   "emended": "\\(\\frac{d}{d y}B^{(\\lambda)}(y,v,\\ldots)\\)",
+   "base": "\\(\\frac{d}{d y}B^{\\lambda)}(y,v,\\ldots)\\)"
+  },
+  {
+   "uid": "P13-07",
+   "german_line": 9089,
+   "method": "auto",
+   "emended": "u_i'}\\right\\}p''(x)=0",
+   "base": "u_i''}\\right\\}p''(x)=0"
+  },
+  {
+   "uid": "P13-07",
+   "german_line": 9093,
+   "method": "auto",
+   "emended": "f=(u_1'-u_2')\\,",
+   "base": "f=(n_1'-u_2')\\,"
+  },
+  {
+   "uid": "P14-06",
+   "german_line": 9250,
+   "method": "auto",
+   "emended": "\\(\\frb\\frr=\\eta^{-1}\\cdot(\\alpha)\\)",
+   "base": "\\(\\frb\\frr=\\eta\\cdot(\\alpha)\\)"
+  },
+  {
+   "uid": "P14-06",
+   "german_line": 9250,
+   "method": "auto",
+   "emended": "\\(\\eta^{-1}\\cdot(\\alpha)\\)",
+   "base": "\\(\\eta\\cdot(\\alpha)\\)"
+  },
+  {
+   "uid": "P15-02",
+   "german_line": 9391,
+   "method": "auto",
+   "emended": "=a'_0x'^n+a'_1x'^{\\,n-1}y'+\\cdots+a'_ny'^n.",
+   "base": "=a'_0x'^n_n+a'_1x'^{\\,n-1}y'+\\cdots+a'_ny'^n."
+  },
+  {
+   "uid": "P15-02",
+   "german_line": 9404,
+   "method": "auto",
+   "emended": "&=\\sigma_0(\\alpha,\\beta)x^n+\\sigma_1(\\alpha,\\beta)x^{n-1}y+\\cdots+\\sigma_n(\\alpha,\\beta)y^n\\notag\\\\",
+   "base": "&=\\sigma_0(\\alpha,\\beta)x^n+\\sigma_1(\\alpha,\\beta)x^{n-1}y+\\cdots\\sigma_n(\\alpha,\\beta)y^n\\notag\\\\"
+  },
+  {
+   "uid": "P15-02",
+   "german_line": 9406,
+   "method": "auto",
+   "emended": "&=\\sigma'_0x'^n+\\sigma'_1x'^{\\,n-1}y'+\\cdots+\\sigma'_ny'^n,",
+   "base": "&=\\sigma'_0x'^n+\\sigma'_1x'^{\\,n-1}y'+\\cdots\\sigma'_ny'^n,"
+  },
+  {
+   "uid": "P15-02",
+   "german_line": 9439,
+   "method": "auto",
+   "emended": "H(\\alpha',\\beta')=I(\\sigma(\\alpha',\\beta'))=I(\\sigma')",
+   "base": "H(\\alpha',\\beta)=I(\\sigma(\\alpha',\\beta'))=I(\\sigma')"
+  },
+  {
+   "uid": "P15-04",
+   "german_line": 9633,
+   "method": "auto",
+   "emended": "F=c\\cdot\\xi_{12}^{\\tau_{12}}\\xi_{13}^{\\tau_{13}}\\xi_{23}^{\\tau_{23}},",
+   "base": "F=c\\cdot\\xi_{12}^{\\tau_{12}}\\xi_{13}^{\\tau_{13}}\\xi_{23}^{\\tau_{13}},"
+  },
+  {
+   "uid": "P15-04",
+   "german_line": 9666,
+   "method": "auto",
+   "emended": "K((ik))\\equiv0\\pmod",
+   "base": "K(ik)\\equiv0\\pmod"
+  },
+  {
+   "uid": "P15-05",
+   "german_line": 9792,
+   "method": "auto",
+   "emended": "\\(u_1,u_2,\\ldots,u_{\\varrho+\\sigma}\\)",
+   "base": "\\(\\varkappa_1,\\varkappa_\\varrho,\\ldots,\\varkappa_{r+\\sigma}\\)"
+  },
+  {
+   "uid": "P16-01",
+   "german_line": 9917,
+   "method": "auto",
+   "emended": "met",
+   "base": "net"
+  },
+  {
+   "uid": "P16-02",
+   "german_line": 9984,
+   "method": "auto",
+   "emended": "\\left[(\\lambda_1x+\\lambda_2y)\\frac{\\p}{\\p",
+   "base": "\\left[(\\lambda_1x+\\lambda_3y)\\frac{\\p}{\\p"
+  },
+  {
+   "uid": "P16-02",
+   "german_line": 10007,
+   "method": "auto",
+   "emended": "\\left[(\\lambda_1x+\\lambda_2y)\\frac{\\p}{\\p",
+   "base": "\\left[(\\lambda_1x+\\lambda_3y)\\frac{\\p}{\\p"
+  },
+  {
+   "uid": "P16-02",
+   "german_line": 10017,
+   "method": "auto",
+   "emended": "+\\beta_\\rho\\Omega^{k_1}\\Delta\\Omega^{k_2}\\cdots\\Delta\\Omega^{k_\\lambda}+\\cdots)F\\\\",
+   "base": "\\beta_\\rho\\Omega^{k_1}\\Delta\\Omega^{k_2}\\cdots\\Delta\\Omega^{k_\\lambda}+\\cdots)F\\\\"
+  },
+  {
+   "uid": "P16-02",
+   "german_line": 10022,
+   "method": "auto",
+   "emended": "F=\\Phi+\\Delta\\Phi_1+\\Delta^2\\Phi_2+\\cdots+\\Delta^i\\Phi_i+\\cdots+\\Delta^p\\Phi_p",
+   "base": "F=\\Phi+\\Delta\\Phi_1+\\Delta^2\\Phi_2+\\cdots+\\Delta^i\\Phi_i+\\cdots\\Delta^p\\Phi_p"
+  },
+  {
+   "uid": "P17-04",
+   "german_line": 10390,
+   "method": "auto",
+   "emended": "\\mx\\overline{\\mb}=\\mx\\overline{\\ma}_1+\\cdots+\\mx\\overline{\\ma}_{k-1}.",
+   "base": "\\mx\\overline{\\mb}=\\mx\\overline{\\ma}_1+\\cdots+\\mx\\overline{\\ma}_{n-1}."
+  },
+  {
+   "uid": "P17-08",
+   "german_line": 10789,
+   "method": "auto",
+   "emended": "\\mathfrak{b}_\\alpha$",
+   "base": "\\mathfrak{b}_\\rho$"
+  },
+  {
+   "uid": "P17-09",
+   "german_line": 10814,
+   "method": "auto",
+   "emended": "M,\\mathfrak{a}_1+\\cdots+\\mathfrak{a}_{\\sigma-1}+\\mathfrak{a}_{\\sigma+1}+\\cdots+\\mathfrak{a}_\\alpha)",
+   "base": "M,\\mathfrak{a}_1+\\cdots+\\mathfrak{a}_{\\sigma-1}+\\mathfrak{a}_{\\sigma+1}+\\cdots+\\alpha_\\sigma)"
+  },
+  {
+   "uid": "P17-11",
+   "german_line": 11047,
+   "method": "auto",
+   "emended": "=\\frac{\\alpha_{21}y_1+\\alpha_{22}y_2}{AD(y)}",
+   "base": "=\\frac{\\alpha_{21}y_1+\\alpha_{22}y_2}{AD(z)}"
+  },
+  {
+   "uid": "P17-12",
+   "german_line": 11194,
+   "method": "auto",
+   "emended": "\\exp\\!\\left(y\\log",
+   "base": "y\\log"
+  },
+  {
+   "uid": "P17-12",
+   "german_line": 11194,
+   "method": "auto",
+   "emended": "x-\\int\\varphi(y)\\,dy+\\alpha\\right).",
+   "base": "x-\\int\\varphi(y)\\,dy+\\alpha."
+  },
+  {
+   "uid": "P17-12",
+   "german_line": 11199,
+   "method": "auto",
+   "emended": "\\exp\\!\\left(y\\log",
+   "base": "y\\log"
+  },
+  {
+   "uid": "P17-12",
+   "german_line": 11199,
+   "method": "auto",
+   "emended": "x-\\frac{y^{i+1}}{i+1}+\\alpha_i\\right)\\qquad(i=1,",
+   "base": "x-\\frac{y^{i+1}}{i+1}+\\alpha_i\\qquad(i=1,"
+  },
+  {
+   "uid": "P19-05",
+   "german_line": 11552,
+   "method": "auto",
+   "emended": "$\\ideal M=[\\ideal N_i^*,\\ideal L_i]$",
+   "base": "$\\ideal M=[\\ideal N_i^*,\\ideal L]$"
+  },
+  {
+   "uid": "P19-07",
+   "german_line": 11748,
+   "method": "auto",
+   "emended": "B^k\\not\\equiv0(\\ideal",
+   "base": "B^k\\not\\equiv(\\ideal"
+  },
+  {
+   "uid": "P19-07",
+   "german_line": 11771,
+   "method": "auto",
+   "emended": "$\\ideal N\\not\\equiv0(\\ideal P)$",
+   "base": "$\\ideal N\\not\\equiv(\\ideal P)$"
+  },
+  {
+   "uid": "P19-14",
+   "german_line": 12292,
+   "method": "auto",
+   "emended": "D_5];",
+   "base": "T_5];"
+  },
+  {
+   "uid": "P19-14",
+   "german_line": 12317,
+   "method": "auto",
+   "emended": "(2a)=[(2\\cdot2^{\\varrho_0}),(2p_1)^{\\varrho_1},\\ldots,(2p_\\alpha)^{\\varrho_\\alpha}];",
+   "base": "(2a)=[(2\\cdot2^{\\varrho_0}),(2p_1)^{\\varrho_1},\\ldots,(2p_a)^{\\varrho_a}];"
+  },
+  {
+   "uid": "P19-15",
+   "german_line": 12373,
+   "method": "auto",
+   "emended": "$r_\\nu=s_1\\leqq s_2\\leqq\\cdots\\leqq s_\\lambda\\leqq r_\\nu$",
+   "base": "$r_\\nu=s_1\\leqq s_2\\leqq s_\\lambda\\leqq r_\\nu$"
+  },
+  {
+   "uid": "P22-03",
+   "german_line": 12931,
+   "method": "auto",
+   "emended": "r=\\Norm(\\Gmod\\mid\\Rmod),\\qquad",
+   "base": "r=\\Norm(\\Gmod\\ \\Rmod),\\qquad"
+  },
+  {
+   "uid": "P22-04",
+   "german_line": 13017,
+   "method": "auto",
+   "emended": "\\alpha_\\lambda(u)\\Phi_\\lambda(y)\\zero{\\overline{\\mideal}_{(u)}};",
+   "base": "\\alpha_\\lambda(u)\\Phi_\\lambda(y)\\zero{\\mideal_{(u)}};"
+  },
+  {
+   "uid": "P22-04",
+   "german_line": 13098,
+   "method": "auto",
+   "emended": "\\left\\{\\sum\\beta_\\mu(u)\\varphi_\\mu(y)\\right\\}^q\\cdot",
+   "base": "\\left\\{\\sum\\beta_\\mu(u)\\varphi_\\lambda(y)\\right\\}^q\\cdot"
+  },
+  {
+   "uid": "P22-04",
+   "german_line": 13098,
+   "method": "auto",
+   "emended": "\\Gamma_\\lambda(y)\\zero{\\overline{\\mideal}_{(u)}},",
+   "base": "\\Gamma_\\lambda(u)\\zero{\\overline{\\mideal}_{(u)}},"
+  },
+  {
+   "uid": "P22-06",
+   "german_line": 13301,
+   "method": "auto",
+   "emended": "b^{(i+1)}_1\\vartheta_1+\\cdots+b^{(i+1)}_t\\vartheta_t\\quad(\\mathfrak",
+   "base": "b^{(i+1)}\\vartheta_1+\\cdots+b^{(i+1)}_t\\vartheta_t\\quad(\\mathfrak"
+  },
+  {
+   "uid": "P22-06",
+   "german_line": 13306,
+   "method": "auto",
+   "emended": "a^{(i+1)}_1\\vartheta_1+\\cdots+a^{(i+1)}_t\\vartheta_t\\quad(\\mathfrak",
+   "base": "a^{(i+1)}\\vartheta_1+\\cdots+a^{(i+1)}\\vartheta_t\\quad(\\mathfrak"
+  },
+  {
+   "uid": "P22-07",
+   "german_line": 13323,
+   "method": "auto",
+   "emended": "$N(\\Gmod_{i-1}\\mid\\Mmod_{i-1})$",
+   "base": "$N(\\Gmod_{i-1}\\cdot\\Mmod_{i-1})$"
+  },
+  {
+   "uid": "P22-07",
+   "german_line": 13397,
+   "method": "auto",
+   "emended": "b^{(i+1)}(x)G(x)\\equiv0(\\mideal);",
+   "base": "b^{(i+2)}(x)G(x)\\equiv0(\\mideal);"
+  },
+  {
+   "uid": "P22-08",
+   "german_line": 13434,
+   "method": "auto",
+   "emended": "A^{(\\lambda)},\\ldots,x_\\lambda^{\\bar",
+   "base": "A^{(\\lambda)},\\ldots,x^{\\bar"
+  },
+  {
+   "uid": "P22-09",
+   "german_line": 13458,
+   "method": "auto",
+   "emended": "$z_i-(\\bar{\\bar x}_i+v_1\\bar{\\bar x}_1+\\cdots+v_{i-1}\\bar{\\bar x}_{i-1})$",
+   "base": "$z_i-(\\bar{\\bar x}_i+v_1\\bar x_1+\\cdots+v_{i-1}\\bar x_{i-1})$"
+  },
+  {
+   "uid": "P23-01",
+   "german_line": 13561,
+   "method": "auto",
+   "emended": "j_n}{x'_1}^{j_1}\\cdots",
+   "base": "i_n}{x'_1}^{j_1}\\cdots"
+  },
+  {
+   "uid": "P23-02",
+   "german_line": 13607,
+   "method": "auto",
+   "emended": "$\\D=|s_{ik}|$",
+   "base": "$\\D=|s_{ik}$"
+  },
+  {
+   "uid": "P23-02",
+   "german_line": 13630,
+   "method": "auto",
+   "emended": "\\frac{\\partial^2 a'}{\\partial y^2}=A_2\\!\\left(a,\\frac{\\partial a}{\\partial x},\\frac{\\partial^2 a}{\\partial x^2}\\right),\\ldots}",
+   "base": "\\frac{\\partial 2a'}{\\partial y^2}=A_2\\!\\left(a,\\frac{\\partial a}{\\partial x},\\frac{\\partial 2a}{\\partial x^2}\\right),\\ldots}"
+  },
+  {
+   "uid": "P24-03",
+   "german_line": 13741,
+   "method": "auto",
+   "emended": "$\\mathsf{P}(u;x_{i+1},\\ldots,x_n)$",
+   "base": "$\\mathsf{P}(u;x_{i-1},\\ldots,x_n)$"
+  },
+  {
+   "uid": "P24-03",
+   "german_line": 13743,
+   "method": "auto",
+   "emended": "R^{(i)}=\\prod\\{z-(v_1\\bar{x}_{1\\nu}+\\cdots+v_{i-1}\\bar{x}_{i-1,\\nu}+v_i\\bar{x}_{i,\\nu})\\}^{\\lambda_\\nu},",
+   "base": "R^{(i)}=\\prod\\{z-(v_1\\bar{x}_{1\\nu}+\\cdots-v_{i-1}\\bar{x}_{i-1,\\nu}-v_i\\bar{x}_{i,\\nu})\\}^{\\lambda_\\nu},"
+  },
+  {
+   "uid": "P24-04",
+   "german_line": 13772,
+   "method": "auto",
+   "emended": "$t_{\\mu\\nu}$",
+   "base": "$T_{\\mu\\nu}$"
+  },
+  {
+   "uid": "P24-05",
+   "german_line": 13825,
+   "method": "auto",
+   "emended": "H^{(i+1)}\\equiv0(\\frakb,\\frakp);\\qquad",
+   "base": "H^{(i+1)}\\equiv0(\\frakb;\\frakp);\\qquad"
+  },
+  {
+   "uid": "P24-05",
+   "german_line": 13846,
+   "method": "auto",
+   "emended": "$\\mathsf{P}(u,x_{i+1},\\ldots,x_n)$",
+   "base": "$\\mathsf{P}(u,x_{i+i},\\ldots,x_n)$"
+  },
+  {
+   "uid": "P24-08",
+   "german_line": 13923,
+   "method": "auto",
+   "emended": "$\\bar{\\fraka}$",
+   "base": "$\\fraka$"
+  },
+  {
+   "uid": "P24-08",
+   "german_line": 13955,
+   "method": "auto",
+   "emended": "c_\\lambda^{(i+1)}\\ne0",
+   "base": "c^{(i+1)}\\ne0"
+  },
+  {
+   "uid": "P29-01",
+   "german_line": 14257,
+   "method": "auto",
+   "emended": "Math.",
+   "base": "Math"
+  },
+  {
+   "uid": "P30-03",
+   "german_line": 14621,
+   "method": "auto",
+   "emended": "\\alpha^n+r_1\\alpha^{n-1}+\\ldots+r_n=0",
+   "base": "\\alpha^n+r_1\\alpha^{n+1}+\\ldots+r_n=0"
+  },
+  {
+   "uid": "P30-04",
+   "german_line": 14790,
+   "method": "auto",
+   "emended": "$\\mathfrak b_1,\\ldots,\\mathfrak b_k$",
+   "base": "$\\mathfrak b_1\\ldots,\\mathfrak b_k$"
+  },
+  {
+   "uid": "P30-07",
+   "german_line": 14978,
+   "method": "auto",
+   "emended": "$\\ma_i[\\not\\equiv0(\\mpideal_1)$,",
+   "base": "$\\ma_i[\\not\\equiv(\\mpideal_1)$,"
+  },
+  {
+   "uid": "P30-07",
+   "german_line": 14978,
+   "method": "auto",
+   "emended": "$\\ma_i^{\\varrho_i}\\equiv0(\\mq_i)]$,",
+   "base": "$\\ma_i^{\\varrho}\\equiv0(\\mq_i)]$,"
+  },
+  {
+   "uid": "P30-08",
+   "german_line": 15015,
+   "method": "auto",
+   "emended": "$\\ma\\ne(0)$",
+   "base": "$a\\ne(0)$"
+  },
+  {
+   "uid": "P30-09",
+   "german_line": 15073,
+   "method": "auto",
+   "emended": "$\\mo,\\mbar\\mpideal_1,\\ldots,\\mbar\\mpideal_{\\mbar r}$",
+   "base": "$\\mo,\\mbar\\mpideal_1,\\ldots,\\mbar\\mpideal_r$"
+  },
+  {
+   "uid": "P30-11",
+   "german_line": 15333,
+   "method": "auto",
+   "emended": "$\\mathfrak A=\\ma:\\mo c$",
+   "base": "$\\mathfrak A=a:\\mo c$"
+  },
+  {
+   "uid": "P30-11",
+   "german_line": 15345,
+   "method": "auto",
+   "emended": "$\\mathfrak T\\mathfrak B\\mathfrak M=\\mathfrak A\\mathfrak M$",
+   "base": "$\\mathfrak T\\mathfrak B\\mathfrak M=\\mathfrak T\\mathfrak A\\mathfrak M$"
+  },
+  {
+   "uid": "P30-11",
+   "german_line": 15345,
+   "method": "auto",
+   "emended": "$\\mathfrak T\\mathfrak B=\\mathfrak A$",
+   "base": "$\\mathfrak T\\mathfrak B=\\mathfrak T\\mathfrak A$"
+  },
+  {
+   "uid": "P30-12",
+   "german_line": 15357,
+   "method": "auto",
+   "emended": "$(\\ma,\\mc)=\\mo$",
+   "base": "$(\\ma\\,\\mc)=\\mo$"
+  },
+  {
+   "uid": "P31-03",
+   "german_line": 15730,
+   "method": "auto",
+   "emended": "R_{i+1}+\\cdots+\\mathfrak",
+   "base": "R_{i+1}+\\cdots\\mathfrak"
+  },
+  {
+   "uid": "P31-04",
+   "german_line": 15757,
+   "method": "auto",
+   "emended": "\\gamma\\delta=(\\gamma_1\\varepsilon_1+\\cdots+\\gamma_r\\varepsilon_r)",
+   "base": "\\gamma\\delta=(\\gamma_1\\varepsilon_1+\\cdots\\gamma_r\\varepsilon_r)"
+  },
+  {
+   "uid": "P31-04",
+   "german_line": 15804,
+   "method": "auto",
+   "emended": "$[\\mR,\\bp_i]$",
+   "base": "$[\\mR,\\bp_s]$"
+  },
+  {
+   "uid": "P31-06",
+   "german_line": 15930,
+   "method": "auto",
+   "emended": "$R_\\beta$",
+   "base": "$\\mR_\\beta$"
+  },
+  {
+   "uid": "P31-06",
+   "german_line": 15930,
+   "method": "auto",
+   "emended": "$R_\\gamma$",
+   "base": "$\\mR_\\gamma$"
+  },
+  {
+   "uid": "P31-07",
+   "german_line": 15932,
+   "method": "auto",
+   "emended": "$R_\\beta$",
+   "base": "$\\mR_\\beta$"
+  },
+  {
+   "uid": "P31-08",
+   "german_line": 16010,
+   "method": "auto",
+   "emended": "\\alpha_1^{(n)}&\\cdots&\\alpha_n^{(n)}",
+   "base": "\\alpha_n^{(1)}&\\cdots&\\alpha_n^{(n)}"
+  },
+  {
+   "uid": "P31-08",
+   "german_line": 16015,
+   "method": "auto",
+   "emended": "$\\mathsf{P}\\bar\\varepsilon_i$",
+   "base": "$\\mathsf{P}\\varepsilon_i$"
+  },
+  {
+   "uid": "P31-09",
+   "german_line": 16043,
+   "method": "auto",
+   "emended": "Idealtheorie,",
+   "base": "Idealtheorie"
+  },
+  {
+   "uid": "P31-09",
+   "german_line": 16061,
+   "method": "auto",
+   "emended": "4.).",
+   "base": "4)."
+  },
+  {
+   "uid": "P31-10",
+   "german_line": 16067,
+   "method": "auto",
+   "emended": "3.",
+   "base": "3"
+  },
+  {
+   "uid": "P31-10",
+   "german_line": 16073,
+   "method": "auto",
+   "emended": "2.",
+   "base": "1."
+  },
+  {
+   "uid": "P32-02",
+   "german_line": 16158,
+   "method": "auto",
+   "emended": "$a_i c=\\gamma_{i1} a_1+\\cdots+\\gamma_{im} a_m$",
+   "base": "$a_i c=\\gamma^i_1 a_1+\\cdots+\\gamma_{im} a_m$"
+  },
+  {
+   "uid": "P32-03",
+   "german_line": 16216,
+   "method": "auto",
+   "emended": "$\\mathrm{K}$",
+   "base": "$K$"
+  },
+  {
+   "uid": "P34-02",
+   "german_line": 16363,
+   "method": "auto",
+   "emended": "221.}.",
+   "base": "221.}"
+  },
+  {
+   "uid": "P34-02",
+   "german_line": 16423,
+   "method": "auto",
+   "emended": "Châtelet,",
+   "base": "Chatelet,"
+  },
+  {
+   "uid": "P34-03",
+   "german_line": 16485,
+   "method": "auto",
+   "emended": "\\mA_1\\supset",
+   "base": "\\mA\\supset"
+  },
+  {
+   "uid": "P34-03",
+   "german_line": 16487,
+   "method": "auto",
+   "emended": "\\mB_1\\supset",
+   "base": "\\mB\\supset"
+  },
+  {
+   "uid": "P34-03",
+   "german_line": 16491,
+   "method": "auto",
+   "emended": "\\mG/\\mA_1,\\",
+   "base": "\\mG/\\mA,\\"
+  },
+  {
+   "uid": "P34-03",
+   "german_line": 16491,
+   "method": "auto",
+   "emended": "\\mA_1/\\mA_2,\\ldots,\\mA_{r-1}/\\mE",
+   "base": "\\mA/\\mA_2,\\ldots,\\mA_{r-1}/\\mE"
+  },
+  {
+   "uid": "P34-03",
+   "german_line": 16495,
+   "method": "auto",
+   "emended": "\\mG/\\mB_1,\\",
+   "base": "\\mG/\\mB,\\"
+  },
+  {
+   "uid": "P34-03",
+   "german_line": 16495,
+   "method": "auto",
+   "emended": "\\mB_1/\\mB_2,\\ldots,\\mB_{s-1}/\\mE.",
+   "base": "\\mB/\\mB_2,\\ldots,\\mB_{s-1}/\\mE."
+  },
+  {
+   "uid": "P34-05",
+   "german_line": 16651,
+   "method": "auto",
+   "emended": "\\mA_{j_1}\\times\\ldots\\times\\mA_{j_\\mu},",
+   "base": "\\mA_{i_1}\\times\\ldots\\times\\mA_{j_\\mu},"
+  },
+  {
+   "uid": "P34-05",
+   "german_line": 16736,
+   "method": "auto",
+   "emended": "$a_1,\\ldots,a_n$",
+   "base": "$a_1,\\ldots a_n$"
+  },
+  {
+   "uid": "P34-06",
+   "german_line": 16877,
+   "method": "auto",
+   "emended": "\\mo/(\\mr_2+\\ldots+\\mr_n)=\\mr_1'+\\mr_1'';",
+   "base": "\\mo/(\\mr_2+\\ldots+\\mr_n)=\\mr_1'+\\mr_2';"
+  },
+  {
+   "uid": "P34-07",
+   "german_line": 17042,
+   "method": "auto",
+   "emended": "$\\ma_i\\cap\\mZ=\\mA_i'$",
+   "base": "$\\ma_i\\cap\\mZ=\\mA_1'$"
+  },
+  {
+   "uid": "P34-09",
+   "german_line": 17407,
+   "method": "auto",
+   "emended": "$c'_{ik}=x^{-1}c_{ik}x$",
+   "base": "$c_{ik}=x^{-1}c_{ik}x$"
+  },
+  {
+   "uid": "P34-09",
+   "german_line": 17410,
+   "method": "auto",
+   "emended": "$\\mo=\\mr_1+\\ldots+\\mr_n=\\mr_1'+\\ldots+\\mr_n'$",
+   "base": "$\\mo=\\mr_1+\\ldots+\\mr_n=\\mr_1'+\\ldots\\mr_n'$"
+  },
+  {
+   "uid": "P34-10",
+   "german_line": 17552,
+   "method": "auto",
+   "emended": "$(y_i=\\sum x_k\\pi_{ik})$",
+   "base": "$(y_i=\\sum x_i\\pi_{ik})$"
+  },
+  {
+   "uid": "P34-13",
+   "german_line": 17910,
+   "method": "auto",
+   "emended": "$\\bar a_1\\Omega+\\ldots+\\bar a_h\\Omega$",
+   "base": "$\\bar a_1\\Omega+\\ldots+\\bar a_p\\Omega$"
+  },
+  {
+   "uid": "P34-14",
+   "german_line": 17962,
+   "method": "auto",
+   "emended": "$z\\to\\zeta^{(\\nu)}$",
+   "base": "$z\\to\\zeta^{(\\nu}$"
+  },
+  {
+   "uid": "P34-14",
+   "german_line": 18008,
+   "method": "auto",
+   "emended": "c_1^{\\lambda_1}\\ldots",
+   "base": "c_1^{\\lambda}\\ldots"
+  },
+  {
+   "uid": "P34-14",
+   "german_line": 18012,
+   "method": "auto",
+   "emended": "a\\to\\chi^{(\\nu)}(a)",
+   "base": "a\\to\\chi^{(r)}(a)"
+  },
+  {
+   "uid": "P34-15",
+   "german_line": 18135,
+   "method": "auto",
+   "emended": "$n_\\nu$",
+   "base": "$n$"
+  },
+  {
+   "uid": "P34-15",
+   "german_line": 18240,
+   "method": "auto",
+   "emended": "\\mathit{Sp}_{\\mo}(a)=\\mathit{Sp}_{\\ma_i}(a),",
+   "base": "\\mathit{Sp}_{\\mo}(\\ma)=\\mathit{Sp}_{\\ma_i}(a),"
+  },
+  {
+   "uid": "P35-02",
+   "german_line": 18426,
+   "method": "auto",
+   "emended": "---.",
+   "base": "---"
+  },
+  {
+   "uid": "P35-02",
+   "german_line": 18447,
+   "method": "auto",
+   "emended": "$\\mathbf{K}(f_1(x),\\ldots,f_t(x))$",
+   "base": "$\\mathrm{K}(f_1(x),\\ldots,f_t(x))$"
+  },
+  {
+   "uid": "P35-02",
+   "german_line": 18447,
+   "method": "auto",
+   "emended": "$t$}",
+   "base": "$t$}."
+  },
+  {
+   "uid": "P35-02",
+   "german_line": 18459,
+   "method": "auto",
+   "emended": "$\\mathfrak{o}$,",
+   "base": "$\\mathfrak{o}$."
+  },
+  {
+   "uid": "P35-03",
+   "german_line": 18519,
+   "method": "auto",
+   "emended": "$u_{t+1},\\ldots,u_r$",
+   "base": "$u_{t+1},\\ldots u_r$"
+  },
+  {
+   "uid": "P35-04",
+   "german_line": 18555,
+   "method": "auto",
+   "emended": "$\\mathbf{K}$",
+   "base": "$\\mathrm{K}$"
+  },
+  {
+   "uid": "P35-04",
+   "german_line": 18555,
+   "method": "auto",
+   "emended": "$\\gamma\\alpha = \\beta \\lambda_1^{\\sigma_1} \\ldots \\lambda_s^{\\sigma_s}$",
+   "base": "$\\gamma\\alpha = \\beta \\lambda_1^{\\sigma_1} \\ldots \\lambda^{\\sigma_s}$"
+  },
+  {
+   "uid": "P35-04",
+   "german_line": 18574,
+   "method": "auto",
+   "emended": "279--298,",
+   "base": "279--298"
+  },
+  {
+   "uid": "P37-01",
+   "german_line": 18681,
+   "method": "auto",
+   "emended": "\\([\\Gg]_{\\frako_\\frakp}\\)",
+   "base": "\\([\\Gg_{\\frako_\\frakp}]\\)"
+  },
+  {
+   "uid": "P39-02",
+   "german_line": 19113,
+   "method": "auto",
+   "emended": "\\(Z\\),",
+   "base": "Z,"
+  },
+  {
+   "uid": "P40-04",
+   "german_line": 19378,
+   "method": "auto",
+   "emended": "\\(z_i=x_i-(x_{l+1}\\alpha_{i,l+1}+\\ldots)\\)",
+   "base": "\\(z_i=x_i-(x_{i+1}\\alpha_{i,l+1}+\\ldots)\\)"
+  },
+  {
+   "uid": "P40-08",
+   "german_line": 19627,
+   "method": "auto",
+   "emended": "2.",
+   "base": "4."
+  },
+  {
+   "uid": "P41-03",
+   "german_line": 19888,
+   "method": "auto",
+   "emended": "---,",
+   "base": "---"
+  },
+  {
+   "uid": "P41-03",
+   "german_line": 19900,
+   "method": "manual",
+   "emended": "\\srcfn{13)}{",
+   "base": "\\srcfnmark{13)}\\srcfntext{18)}{",
+   "note": "Printed footnote text misnumbered 18) for mark 13)"
+  },
+  {
+   "uid": "P41-03",
+   "german_line": 19909,
+   "method": "auto",
+   "emended": "---,",
+   "base": "---"
+  },
+  {
+   "uid": "P42-01",
+   "german_line": 20013,
+   "method": "auto",
+   "emended": "$z\\bar u_h=\\bar u_hz$",
+   "base": "$zu_h=u_hz$"
+  },
+  {
+   "uid": "P42-03",
+   "german_line": 20101,
+   "method": "auto",
+   "emended": "=\\widetilde{\\mathfrak a}\\mathrm{E}_{\\mathfrak g}\\mathfrak a=\\mathfrak O_{\\mathfrak a}.",
+   "base": "=\\widetilde{\\mathfrak a}\\mathrm{E}_{\\mathfrak g}\\mathfrak a=\\mathfrak O\\,."
+  },
+  {
+   "uid": "P43-04",
+   "german_line": 20345,
+   "method": "auto",
+   "emended": "$T,\\overline",
+   "base": "von $T,\\overline"
+  },
+  {
+   "uid": "P43-04",
+   "german_line": 20365,
+   "method": "manual",
+   "emended": "§ 1, \\textbf{2}",
+   "base": "\\textbf{2}",
+   "note": "Printed reference omits § 1"
+  },
+  {
+   "uid": "P43-07",
+   "german_line": 20588,
+   "method": "auto",
+   "emended": "$\\mathfrak A e_i\\varepsilon_i$",
+   "base": "$\\mathfrak A e\\varepsilon_i$"
+  },
+  {
+   "uid": "P43-07",
+   "german_line": 20594,
+   "method": "auto",
+   "emended": "$\\mathfrak D e_i\\varepsilon_i$",
+   "base": "$\\mathfrak d e_i\\varepsilon_i$"
+  },
+  {
+   "uid": "P43-07",
+   "german_line": 20596,
+   "method": "auto",
+   "emended": "e_1+\\cdots+\\mathfrak",
+   "base": "e_i+\\cdots+\\mathfrak"
+  },
+  {
+   "uid": "P43-09",
+   "german_line": 20826,
+   "method": "auto",
+   "emended": "A^{(i)}[y\\to\\eta^{(i)}]",
+   "base": "A[y\\to\\eta^{(i)}]"
+  },
+  {
+   "uid": "P43-10",
+   "german_line": 20972,
+   "method": "auto",
+   "emended": "a_0(x)\\equiv0(p^2),\\ldots,a_{\\varrho-1}(x)\\equiv0(p^2)",
+   "base": "a_0(\\alpha)\\equiv0(p^2),\\ldots,a_{\\varrho-1}(\\alpha)\\equiv0(p^2)"
+  },
+  {
+   "uid": "P43-10",
+   "german_line": 20976,
+   "method": "auto",
+   "emended": "a_0(x)\\equiv0(p^t),\\ldots,a_{\\varrho-1}(x)\\equiv0(p^t).",
+   "base": "a_0(\\alpha)\\equiv0(p^t),\\ldots,a_{\\varrho-1}(\\alpha)\\equiv0(p^t)."
+  },
+  {
+   "uid": "P44-01",
+   "german_line": 21094,
+   "method": "auto",
+   "emended": "D^*\\subseteqq\\mathsf",
+   "base": "D^*\\subseteqq"
+  },
+  {
+   "uid": "P44-02",
+   "german_line": 21214,
+   "method": "auto",
+   "emended": "&=c(x_1,\\ldots,x_n)P=((x_1,\\ldots,x_n)C)P\\\\",
+   "base": "&=c(x_1,\\ldots,x_n)P=((x,\\ldots,x_n)C)P\\\\"
+  },
+  {
+   "uid": "P44-02",
+   "german_line": 21215,
+   "method": "auto",
+   "emended": "&=(x_1,\\ldots,x_n)CP=((y_1,\\ldots,y_n)P^{-1})CP\\\\",
+   "base": "&=(x_1,\\ldots,x_n)CP=((y_p,\\ldots,y_n)P^{-1})CP\\\\"
+  },
+  {
+   "uid": "P44-02",
+   "german_line": 21236,
+   "method": "auto",
+   "emended": "\\(\\sum x_i\\tau_i=\\sum x_i\\overline{\\tau}_i\\)",
+   "base": "\\(\\sum x\\tau_i=\\sum x_i\\overline{\\tau}_i\\)"
+  },
+  {
+   "uid": "P44-04",
+   "german_line": 21454,
+   "method": "auto",
+   "emended": "E_1=e_i+\\cdots",
+   "base": "e_1=e_i+\\cdots"
+  },
+  {
+   "uid": "P44-05",
+   "german_line": 21524,
+   "method": "auto",
+   "emended": "\\(\\mathfrak S=\\mathfrak K_1+\\cdots+\\mathfrak K_r\\)",
+   "base": "\\(\\mathfrak S=\\mathfrak K_1+\\cdots+\\mathfrak K_\\gamma\\)"
+  },
+  {
+   "uid": "P44-05",
+   "german_line": 21618,
+   "method": "auto",
+   "emended": "P\\)",
+   "base": "P\\),"
+  },
+  {
+   "uid": "P44-06",
+   "german_line": 21639,
+   "method": "auto",
+   "emended": "a_j+\\cdots+x_ha_ja_i^{-1}a_h",
+   "base": "a_j+\\cdots+x_na_ja_i^{-1}a_n"
+  },
+  {
+   "uid": "P44-06",
+   "german_line": 21640,
+   "method": "auto",
+   "emended": "=x_1a_1+\\cdots+x_ha_h",
+   "base": "=x_1a_1+\\cdots+x_na_n"
+  },
+  {
+   "uid": "P44-07",
+   "german_line": 21890,
+   "method": "auto",
+   "emended": "\\(z_i\\)",
+   "base": "\\(\\mathsf{Z}_i\\)"
+  },
+  {
+   "uid": "P44-08",
+   "german_line": 22049,
+   "method": "auto",
+   "emended": "_1+\\sum\\varrho_1^{(q+1)}\\varkappa",
+   "base": "_1+\\sum\\varrho_1^{q+1}\\varkappa"
+  },
+  {
+   "uid": "P44-10",
+   "german_line": 22254,
+   "method": "auto",
+   "emended": "j^{*-1}ij^*=-i.",
+   "base": "j^{*-1}ij^*=-1."
+  },
+  {
+   "uid": "P44-10",
+   "german_line": 22269,
+   "method": "auto",
+   "emended": "j^{*-2}j^*j^{*2}&=j^*\\\\",
+   "base": "j^{*-2}jj^{*2}&=j^*\\\\"
+  },
+  {
+   "uid": "P44-11",
+   "german_line": 22297,
+   "method": "auto",
+   "emended": "\\(\\mathsf{G}\\cong \\mathfrak K^*/\\mathsf P^*\\)",
+   "base": "\\(G\\cong \\mathfrak K^*/\\mathsf P^*\\)"
+  },
+  {
+   "uid": "P44-13",
+   "german_line": 22494,
+   "method": "auto",
+   "emended": "K_{r\\{\\mathsf{Z}_i,\\mathsf{Z}_k\\}}e_i,\\qquad",
+   "base": "K_{i\\{\\mathsf{Z}_i,\\mathsf{Z}_k\\}}e_i,\\qquad"
+  },
+  {
+   "uid": "P44-13",
+   "german_line": 22497,
+   "method": "auto",
+   "emended": "\\(\\mathfrak l_i=\\mathfrak K_{r\\Gamma}\\bar{\\mathfrak l}_i\\)",
+   "base": "\\(\\bar{\\mathfrak l}_i=\\mathfrak K_{r\\Gamma}\\bar{\\mathfrak l}_i\\)"
+  },
+  {
+   "uid": "P44-13",
+   "german_line": 22504,
+   "method": "auto",
+   "emended": "\\(\\bar{\\mathfrak l}_i\\cdot p_{ik}=\\bar{\\mathfrak l}_k\\)",
+   "base": "\\(\\mathfrak l_i\\cdot p_{ik}=\\mathfrak l_k\\)"
+  },
+  {
+   "uid": "P44-13",
+   "german_line": 22563,
+   "method": "auto",
+   "emended": "\\(\\{\\mathsf{Z}_1,\\mathsf{Z}_k\\}\\)",
+   "base": "\\(\\{\\mathfrak l_1,\\mathfrak l_k\\}\\)"
+  },
+  {
+   "uid": "P44-13",
+   "german_line": 22577,
+   "method": "auto",
+   "emended": "\\alpha_{ik}^{(j)*}=\\frac{\\delta_{ij}\\delta_{jk}}{\\delta_{ik}}\\alpha_{ik}^{(j)}.",
+   "base": "\\alpha_{ik}^{(i)*}=\\frac{\\delta_{ij}\\delta_{jk}}{\\delta_{ik}}\\alpha_{ik}^{(j)}."
+  },
+  {
+   "uid": "P44-14",
+   "german_line": 22622,
+   "method": "auto",
+   "emended": "\\(\\mathfrak l_i=\\mathfrak K_{r\\Gamma}e_i\\)",
+   "base": "\\(\\mathfrak l_i=\\mathfrak K_re_i\\)"
+  },
+  {
+   "uid": "P44-14",
+   "german_line": 22638,
+   "method": "auto",
+   "emended": "\\(\\mathfrak z'_1\\)",
+   "base": "\\(\\mathfrak z_1\\)"
+  },
+  {
+   "uid": "P44-14",
+   "german_line": 22651,
+   "method": "auto",
+   "emended": "\\(e_i^*\\)",
+   "base": "\\(e'_i\\)"
+  },
+  {
+   "uid": "P44-14",
+   "german_line": 22652,
+   "method": "auto",
+   "emended": "e_i^*=\\lambda^{-1}e'_iE'\\lambda.",
+   "base": "e'_i=\\lambda^{-1}e'_iE'\\lambda."
+  },
+  {
+   "uid": "P44-14",
+   "german_line": 22662,
+   "method": "auto",
+   "emended": "\\(e_i\\)",
+   "base": "\\(l_i\\)"
+  },
+  {
+   "uid": "P44-14",
+   "german_line": 22701,
+   "method": "auto",
+   "emended": "ts=e_1^*+\\cdots+e_n^*=\\xi^*,",
+   "base": "ts=e_1^*+\\cdots+e_u^*=\\xi^*,"
+  },
+  {
+   "uid": "P44-14",
+   "german_line": 22706,
+   "method": "auto",
+   "emended": "l_i\\mathfrak l_i=\\mathfrak",
+   "base": "l_il_i=\\mathfrak"
+  },
+  {
+   "uid": "P44-14",
+   "german_line": 22735,
+   "method": "auto",
+   "emended": "q_i\\subseteqq\\lambda^{-1}\\mathfrak",
+   "base": "q_i\\leqq\\lambda^{-1}\\mathfrak"
+  },
+  {
+   "uid": "P44-14",
+   "german_line": 22744,
+   "method": "auto",
+   "emended": "\\gamma_{ik}\\in\\{\\mathsf{Z}_i,\\mathsf{Z}_k\\},",
+   "base": "\\gamma_{ik}c\\{\\mathsf{Z}_i\\mathsf{Z}_k\\},"
+  },
+  {
+   "uid": "P44-15",
+   "german_line": 22817,
+   "method": "auto",
+   "emended": "=S\\mathfrak",
+   "base": "=\\mathfrak L\\mathfrak"
+  },
+  {
+   "uid": "P44-15",
+   "german_line": 22860,
+   "method": "auto",
+   "emended": "j}r_{j\\lambda}s_{\\lambda",
+   "base": "j}r_{j\\lambda}\\varepsilon_{\\lambda"
+  },
+  {
+   "uid": "P44-15",
+   "german_line": 22866,
+   "method": "auto",
+   "emended": "p_{jk}\\xi_{jk}^{(\\lambda)}",
+   "base": "p_{jk}\\xi_{ik}^{(\\lambda)}"
+  },
+  {
+   "uid": "P44-15",
+   "german_line": 22893,
+   "method": "auto",
+   "emended": "\\alpha_{ij}^{(k)n}=\\frac{\\delta_{ik}\\delta_{kj}}{\\delta_{ij}},",
+   "base": "\\alpha_{ij}^{(k)n}=\\frac{\\delta_{ik}\\delta_{kj}}{\\delta_{ik}},"
+  },
+  {
+   "uid": "P44-16",
+   "german_line": 22984,
+   "method": "auto",
+   "emended": "p_i^{\\sigma_i}\\cdot",
+   "base": "p_i^{\\varrho_i}\\cdot"
+  },
+  {
+   "uid": "P44-16",
+   "german_line": 22991,
+   "method": "auto",
+   "emended": "K^{(i)},",
+   "base": "K^{(j)},"
+  },
+  {
+   "uid": "P44-17",
+   "german_line": 23191,
+   "method": "auto",
+   "emended": "k_{S_n}u_S.",
+   "base": "k_{S_1}u_S."
+  },
+  {
+   "uid": "P44-17",
+   "german_line": 23222,
+   "method": "auto",
+   "emended": "k_{S_n})M",
+   "base": "k_S)M"
+  },
+  {
+   "uid": "P44-18",
+   "german_line": 23280,
+   "method": "auto",
+   "emended": "K_r:\\mathsf{P})=n^2;\\qquad",
+   "base": "K_r:\\mathsf{P})\\equiv n^2;\\qquad"
+  },
+  {
+   "uid": "P44-18",
+   "german_line": 23280,
+   "method": "auto",
+   "emended": "r:\\mathsf{P})=n\\cdot",
+   "base": "r:\\mathsf{P})\\equiv n\\cdot"
+  },
+  {
+   "uid": "P44-18",
+   "german_line": 23295,
+   "method": "auto",
+   "emended": "A_TA_S^T=A_{ST}\\cdot",
+   "base": "A_T\\mathrm{A}_s^T=A_{ST}\\cdot"
+  },
+  {
+   "uid": "P44-18",
+   "german_line": 23295,
+   "method": "auto",
+   "emended": "a_{S,T}^{-1}",
+   "base": "a_{S,T^{-1}}"
+  },
+  {
+   "uid": "P44-19",
+   "german_line": 23459,
+   "method": "auto",
+   "emended": "\\(\\mathfrak M=\\sum\\mathfrak A_{S_i}\\)",
+   "base": "\\(\\mathfrak M=\\bar z\\mathfrak A_{S_i}\\)"
+  },
+  {
+   "uid": "P44-20",
+   "german_line": 23515,
+   "method": "auto",
+   "emended": "\\(\\mathfrak K_rc_{11}\\)",
+   "base": "\\(\\mathfrak K_rc_n\\)"
+  },
+  {
+   "uid": "P44-20",
+   "german_line": 23527,
+   "method": "auto",
+   "emended": "A_j=\\mathfrak",
+   "base": "A_f=\\mathfrak"
+  },
+  {
+   "uid": "P44-20",
+   "german_line": 23536,
+   "method": "auto",
+   "emended": "\\(\\mathfrak A_j\\)",
+   "base": "\\(\\mathfrak A_f\\)"
+  },
+  {
+   "uid": "P44-20",
+   "german_line": 23542,
+   "method": "auto",
+   "emended": "\\(e_1\\mathfrak A_je_1\\)",
+   "base": "\\(e_1\\mathfrak A_fe_1\\)"
+  },
+  {
+   "uid": "P44-20",
+   "german_line": 23544,
+   "method": "auto",
+   "emended": "\\(\\widetilde{\\mathfrak G}=\\{\\ldots,e_1u_S\\bar u_Se_1,\\ldots\\}\\)",
+   "base": "\\(\\overline{\\mathfrak G}=\\{-,e_1u_S\\bar u_Se_1,-\\}\\)"
+  },
+  {
+   "uid": "P44-20",
+   "german_line": 23559,
+   "method": "auto",
+   "emended": "\\(\\sum a_i\\bar A_i\\bar u_R=\\sum a_i\\bar u_R\\bar A_i^R=\\bar u_R\\sum(a_i^R)^{R^{-1}}\\bar A_i^{-R}\\)",
+   "base": "\\(\\sum a_i\\bar A_i\\bar u_R=\\sum a_i\\bar u_RA_i^R=\\bar u_R\\sum(a_i^R)^{R^{-1}}\\bar A_i^{-R}\\)"
+  },
+  {
+   "uid": "P44-21",
+   "german_line": 23656,
+   "method": "auto",
+   "emended": "u^\\mu=au^\\varrho\\quad(\\nu+\\mu=n+\\varrho,\\",
+   "base": "u^\\mu=au^\\varrho\\quad(\\tau+\\mu=n+\\varrho,\\"
+  },
+  {
+   "uid": "P44-21",
+   "german_line": 23690,
+   "method": "auto",
+   "emended": "\\(\\{\\mathfrak K\\}\\)",
+   "base": "\\(\\mathfrak K\\)"
+  },
+  {
+   "uid": "P44-22",
+   "german_line": 23719,
+   "method": "auto",
+   "emended": "\\(i^2=-1\\)",
+   "base": "\\(1^2=-1\\)"
+  },
+  {
+   "uid": "P45-02",
+   "german_line": 23820,
+   "method": "auto",
+   "emended": "K_2\\\\",
+   "base": "K_1\\\\"
+  },
+  {
+   "uid": "P45-02",
+   "german_line": 23821,
+   "method": "auto",
+   "emended": "K_3\\\\",
+   "base": "K_2\\\\"
+  },
+  {
+   "uid": "P45-03",
+   "german_line": 23896,
+   "method": "auto",
+   "emended": "h_1y,\\ldots,h_1y^{(g_1)-1}.",
+   "base": "h_1y,\\ldots.\\ h_1y^{(g_1)-1}."
+  },
+  {
+   "uid": "P45-03",
+   "german_line": 23931,
+   "method": "auto",
+   "emended": "f_i-(f_i(0,y):y^{(g_i)})g_i;",
+   "base": "f_i-(f(0,y):y^{(g_i)})g_i;"
+  }
+ ],
+ "skipped_german_prose_typos": [
+  {
+   "uid": "P02-04",
+   "german_line": 880,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Funktionaldeterminanten\\srcfn{*)}{vgl.",
+   "base": "Funktionalindetermanten\\srcfn{*)}{vgl."
+  },
+  {
+   "uid": "P04-04",
+   "german_line": 3809,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Reihen",
+   "base": "Reiheh"
+  },
+  {
+   "uid": "P05-01",
+   "german_line": 4558,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "\\srcspaced{Gesamtheit}",
+   "base": "\\textbf{Gesamtheit}"
+  },
+  {
+   "uid": "P06-01",
+   "german_line": 4613,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Hentzelt.",
+   "base": "Hentzelt.."
+  },
+  {
+   "uid": "P06-01",
+   "german_line": 4615,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "B.",
+   "base": "B"
+  },
+  {
+   "uid": "P06-01",
+   "german_line": 4623,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "aus",
+   "base": "ans"
+  },
+  {
+   "uid": "P06-01",
+   "german_line": 4630,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "h. Größen",
+   "base": "Größen"
+  },
+  {
+   "uid": "P06-05",
+   "german_line": 5129,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "man",
+   "base": "mau"
+  },
+  {
+   "uid": "P06-06",
+   "german_line": 5237,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Integritätsbereichs",
+   "base": "Integritätsbereich"
+  },
+  {
+   "uid": "P06-07",
+   "german_line": 5343,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Sei umgekehrt $\\Kfield_{n\\sigma}$ ein beliebiger Körper rationaler Funktionen (a",
+   "base": "Sei umgekehrt $\\Kfield_{n\\sigma}$ ein beliebiger Körper rationaler Funktionen (a"
+  },
+  {
+   "uid": "P06-09",
+   "german_line": 5634,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "algebraisch ganz von den zu $\\Gdom_{nn}$ gehörigen symmetrischen Elementarfunkti",
+   "base": "algebraisch ganz von den zu $\\Gdom_{nn}$ gehörigen symmetrischen Elementarfunkti"
+  },
+  {
+   "uid": "P08-01",
+   "german_line": 5974,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Ich zeige im folgenden in I., daß diese Vermutung tatsächlich zutrifft, und zwar",
+   "base": "Ich zeige im folgenden in I., daß diese Vermutung tatsächlich zutrifft, und zwar"
+  },
+  {
+   "uid": "P08-03",
+   "german_line": 6262,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "ausdrückt",
+   "base": "audrückt"
+  },
+  {
+   "uid": "P08-03",
+   "german_line": 6262,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Differentialgleichung",
+   "base": "Differentialgleichung:"
+  },
+  {
+   "uid": "P08-03",
+   "german_line": 6340,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Kombinationen",
+   "base": "Kombiuationen"
+  },
+  {
+   "uid": "P09-02",
+   "german_line": 6623,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "durchlaufen.}\\srcfn{***)}{Die",
+   "base": "durchlaufe.}\\srcfn{***)}{Die"
+  },
+  {
+   "uid": "P09-04",
+   "german_line": 6869,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "abgeschlossen.}",
+   "base": "abgeschlossen.}."
+  },
+  {
+   "uid": "P09-04",
+   "german_line": 6898,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "algebraisch-ganze",
+   "base": "algebraisch-ganse"
+  },
+  {
+   "uid": "P11-01",
+   "german_line": 7899,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Die \\glqq{}rationale\\grqq{}, algebraisch arbeitende Richtung stützt sich auf den",
+   "base": "Die \\glqq{}rationale\\grqq{}, algebraisch arbeitende Richtung stützt sich auf den"
+  },
+  {
+   "uid": "P11-01",
+   "german_line": 7932,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Funktionen",
+   "base": "Funkticnen"
+  },
+  {
+   "uid": "P11-02",
+   "german_line": 7942,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "3. Es ist nun wesentlich, daß diese ganze Betrachtung sich umkehren läßt; und so",
+   "base": "3. Es ist nun wesentlich, daß diese ganze Betrachtung sich umkehren läßt; und so"
+  },
+  {
+   "uid": "P11-02",
+   "german_line": 7984,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Funktionen",
+   "base": "Funtionen"
+  },
+  {
+   "uid": "P11-03",
+   "german_line": 8017,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "aus",
+   "base": "ans"
+  },
+  {
+   "uid": "P12-01",
+   "german_line": 8107,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Systemen",
+   "base": "System"
+  },
+  {
+   "uid": "P12-02",
+   "german_line": 8427,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "höheren",
+   "base": "höhere"
+  },
+  {
+   "uid": "P12-02",
+   "german_line": 8468,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Reduktionssatz",
+   "base": "Reduktionsssatz"
+  },
+  {
+   "uid": "P13-01",
+   "german_line": 8511,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "differenzierbar,",
+   "base": "differentieerbar,"
+  },
+  {
+   "uid": "P13-01",
+   "german_line": 8531,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "durchführbar",
+   "base": "durchfuhrbar"
+  },
+  {
+   "uid": "P13-02",
+   "german_line": 8608,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Sätze;",
+   "base": "Sätze"
+  },
+  {
+   "uid": "P13-03",
+   "german_line": 8744,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Relationen",
+   "base": "Relationeu"
+  },
+  {
+   "uid": "P13-04",
+   "german_line": 8768,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Da die Lagrangeschen Ausdrücke einer Divergenz identisch verschwinden, zeigt die",
+   "base": "Da die Lagrangeschen Ausdrück einer Divergenz identisch verschwinden, zeigt die "
+  },
+  {
+   "uid": "P13-04",
+   "german_line": 8794,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "nur} \\(\\varrho\\)",
+   "base": "nur}"
+  },
+  {
+   "uid": "P13-04",
+   "german_line": 8827,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "linearer",
+   "base": "linear"
+  },
+  {
+   "uid": "P13-05",
+   "german_line": 8916,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Transformationen",
+   "base": "Tansformationen"
+  },
+  {
+   "uid": "P13-06",
+   "german_line": 9009,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "\\srcspaced{Die} \\(\\varrho\\) \\srcspaced{ersten Integrale, die einer} \\(\\G_\\varrho",
+   "base": "\\srcspaced{Die} \\(\\varrho\\) \\srcspaced{ersten Integrale, die einer} \\(\\G_\\varrho"
+  },
+  {
+   "uid": "P13-06",
+   "german_line": 9027,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "und die \\(B^{(\\lambda)}\\) selbst setzen sich also linear aus den \\(\\chi\\), d.\\,h",
+   "base": "und die \\(B^{(\\lambda)}\\) selbst setzen sich also linear aus den \\(\\chi\\), d.\\,h"
+  },
+  {
+   "uid": "P13-07",
+   "german_line": 9029,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Sind umgekehrt die Divergenzrelationen lineare Verbindungen der Abhängigkeiten (",
+   "base": "Sind umgekehrt die Divergenzrelationen lineare Verbindungen der Abhängigkeiten ("
+  },
+  {
+   "uid": "P13-07",
+   "german_line": 9091,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Ableitungen",
+   "base": "Ableitungeu"
+  },
+  {
+   "uid": "P14-02",
+   "german_line": 9166,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "\\emph{Ist \\(M\\) ein Modul in bezug auf \\(\\mathfrak J\\), dessen Elemente aus Line",
+   "base": "\\emph{Ist \\(M\\) ein Modul in bezug auf \\(\\mathfrak J\\), dessen Elemente aus Line"
+  },
+  {
+   "uid": "P14-03",
+   "german_line": 9194,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Funktionen",
+   "base": "Funktion"
+  },
+  {
+   "uid": "P14-03",
+   "german_line": 9196,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Zu wirklich neuen Resultaten führt die weitere Tatsache, daß jedes Polynom mit g",
+   "base": "Zu wirklich neuen Resultaten führt die weitere Tatsache, daß jedes Polynom mit g"
+  },
+  {
+   "uid": "P14-04",
+   "german_line": 9213,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "gehen",
+   "base": "geben"
+  },
+  {
+   "uid": "P14-04",
+   "german_line": 9216,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Fällen,",
+   "base": "Eällen,"
+  },
+  {
+   "uid": "P14-04",
+   "german_line": 9218,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Insbesondere läßt sich als ausgezeichnete Kurve der \\glqq{}Klasse\\grqq{} --- den",
+   "base": "Insbesondere läßt sich als ausgezeichnete Kurve der \\glqq{}Klasse\\grqq{} --- den"
+  },
+  {
+   "uid": "P14-06",
+   "german_line": 9248,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "kommenden",
+   "base": "kommen-"
+  },
+  {
+   "uid": "P14-06",
+   "german_line": 9252,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Hauptideale;",
+   "base": "Haupideale;"
+  },
+  {
+   "uid": "P14-07",
+   "german_line": 9256,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "invariant",
+   "base": "invarient"
+  },
+  {
+   "uid": "P15-01",
+   "german_line": 9308,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Dieser Endlichkeitsbeweis läßt sich so charakterisieren: Man zerlegt die Grundfo",
+   "base": "Dieser Endlichkeitsbeweis läßt sich so charakterisieren: Man zerlegt die Grundfo"
+  },
+  {
+   "uid": "P15-05",
+   "german_line": 9886,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Invarianten",
+   "base": "Invariauten"
+  },
+  {
+   "uid": "P17-02",
+   "german_line": 10155,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "diejenige",
+   "base": "diejenigen"
+  },
+  {
+   "uid": "P17-05",
+   "german_line": 10481,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "das erste $Q$; da nun ein beliebiges $Q_\\rho=\\xi_1^{h_{\\rho1}}\\cdots\\xi_n^{h_{\\r",
+   "base": "das erste $Q$; da nun ein beliebiges $Q_\\rho=\\xi_1^{h_{\\rho1}}\\cdots\\xi_n^{h_{\\r"
+  },
+  {
+   "uid": "P17-07",
+   "german_line": 10635,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Polynome",
+   "base": "Polynomen"
+  },
+  {
+   "uid": "P17-10",
+   "german_line": 10966,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Hat umgekehrt ein Modul eine unendliche Restgruppe, so zeigt man auf demselben W",
+   "base": "Hat umgekehrt ein Modul eine unendliche Restgruppe, so zeigt man auf demselben W"
+  },
+  {
+   "uid": "P19-03",
+   "german_line": 11350,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Anwendungen",
+   "base": "Anwenwendungen"
+  },
+  {
+   "uid": "P19-03",
+   "german_line": 11398,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "keinen",
+   "base": "seinen"
+  },
+  {
+   "uid": "P19-05",
+   "german_line": 11541,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "entstehen:",
+   "base": "enstehen:"
+  },
+  {
+   "uid": "P19-05",
+   "german_line": 11552,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Idealen,",
+   "base": "Ideale,"
+  },
+  {
+   "uid": "P19-07",
+   "german_line": 11777,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "festen",
+   "base": "festem"
+  },
+  {
+   "uid": "P19-07",
+   "german_line": 11779,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Zusammenfassend",
+   "base": "Zusamenfassend"
+  },
+  {
+   "uid": "P19-08",
+   "german_line": 11803,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Relativprimseins",
+   "base": "relativprim"
+  },
+  {
+   "uid": "P19-10",
+   "german_line": 11941,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "relativprim",
+   "base": "relativ prim"
+  },
+  {
+   "uid": "P19-15",
+   "german_line": 12329,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "2. Ein Beispiel eines \\emph{nicht-kommutativen Ringbereichs} bietet die in der A",
+   "base": "2. Ein Beispiel eines \\emph{nicht-kommutativen Ringbereichs} bietet die in der A"
+  },
+  {
+   "uid": "P19-15",
+   "german_line": 12340,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "ibid.,",
+   "base": "ibid,,"
+  },
+  {
+   "uid": "P19-15",
+   "german_line": 12364,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "entsprechen:",
+   "base": "ensprechen:"
+  },
+  {
+   "uid": "P19-15",
+   "german_line": 12385,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "In der Tat besitzen die Moduln $(\\xi,p\\eta)$; $(p\\xi,\\eta)$; $(p\\xi,(p-1)\\xi+\\et",
+   "base": "In der Tat besitzen die Moduln $(\\xi,p\\eta)$; $(p\\xi,\\eta)$; $(p\\xi,(p-1)\\xi+\\et"
+  },
+  {
+   "uid": "P20-03",
+   "german_line": 12579,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "einem",
+   "base": "einen"
+  },
+  {
+   "uid": "P20-03",
+   "german_line": 12594,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Dann bleibt die für den genauen Grad von $\\bar E(x)$ gebildete Reduzibilitätsfor",
+   "base": "Dann bleibt die für den genauen Grad von $\\bar E(x)$ gebildete Reduzibilitätsfor"
+  },
+  {
+   "uid": "P22-02",
+   "german_line": 12849,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "läßt.",
+   "base": "läßt.."
+  },
+  {
+   "uid": "P22-03",
+   "german_line": 12968,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "zu",
+   "base": "zur"
+  },
+  {
+   "uid": "P22-03",
+   "german_line": 12968,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Spezialfall",
+   "base": "Speziallfall"
+  },
+  {
+   "uid": "P22-06",
+   "german_line": 13262,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "H(\\xi)\\equiv0(\\Gmod^*_{i-1});\\qquad\\hbox{also}\\qquad",
+   "base": "H(\\xi)\\equiv0(G^*_{i-1});\\qquad\\hbox{also}\\qquad"
+  },
+  {
+   "uid": "P22-07",
+   "german_line": 13340,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Elementarteilerform",
+   "base": "Elementarform"
+  },
+  {
+   "uid": "P22-07",
+   "german_line": 13340,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "umgekehrt",
+   "base": "umgekekrt"
+  },
+  {
+   "uid": "P22-07",
+   "german_line": 13395,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Linearformenmodul",
+   "base": "Linearfotmenmodul"
+  },
+  {
+   "uid": "P22-10",
+   "german_line": 13506,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "entsprechenden",
+   "base": "ensprechenden"
+  },
+  {
+   "uid": "P22-10",
+   "german_line": 13508,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Es sei noch kurz der spezielle Fall betrachtet, wo $\\mathsf{P}$ von der Charakte",
+   "base": "Es sei noch kurz der spezielle Fall betrachtet, wo $\\mathsf{P}$ von der Charakte"
+  },
+  {
+   "uid": "P23-01",
+   "german_line": 13568,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Graden",
+   "base": "Geraden"
+  },
+  {
+   "uid": "P24-03",
+   "german_line": 13745,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "keine,",
+   "base": "keine"
+  },
+  {
+   "uid": "P24-05",
+   "german_line": 13820,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Zum Beweise des ersten Teiles von Satz II ist jetzt nur zu bemerken, daß jedes P",
+   "base": "Zum Beweise des ersten Teiles von Satz II ist jetzt nur zu bemerken, daß jedes P"
+  },
+  {
+   "uid": "P24-06",
+   "german_line": 13852,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "\\srcspaced{Satz III.} \\emph{Dem Restklassenkörper $(\\mathfrak{K})$ eines Primide",
+   "base": "\\srcspaced{Satz III.} \\emph{Dem Restklassenkörper $(\\mathfrak{K})$ eines Primide"
+  },
+  {
+   "uid": "P24-11",
+   "german_line": 14118,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Zum Beweise ist vorerst zu bemerken, daß allgemein Norm und Elementarteilerform ",
+   "base": "Zum Beweise ist vorerst zu bemerken, daß allgemein Norm und Elementarteilerform "
+  },
+  {
+   "uid": "P24-12",
+   "german_line": 14134,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "\\srcspaced{Satz XVII.} \\emph{Ist $\\frakp$ ein absolutes Primideal mit ganzen Zah",
+   "base": "\\srcspaced{Satz XVII.} \\emph{Ist $\\frakp$ ein absolutes Primideal mit ganzen Zah"
+  },
+  {
+   "uid": "P29-01",
+   "german_line": 14259,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "\\srcspaced{Endlichkeitskriterium}\\footnote{Vergl. E. \\srcspaced{Noether}, Algebr",
+   "base": "\\srcspaced{Endlichkeitskriterium}\\footnote{Vergl. E. \\srcspaced{Noether}, Algebr"
+  },
+  {
+   "uid": "P29-01",
+   "german_line": 14261,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "beweisen.",
+   "base": "beweisen"
+  },
+  {
+   "uid": "P29-02",
+   "german_line": 14339,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "das",
+   "base": "des"
+  },
+  {
+   "uid": "P30-02",
+   "german_line": 14590,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "abgeleitete",
+   "base": "abgeleitetete"
+  },
+  {
+   "uid": "P30-05",
+   "german_line": 14905,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Einem $\\mR$-Modul $\\mB$ aus $\\mathsf{M}$ entspricht also homomorph ein $\\mR$-Mod",
+   "base": "Einem $\\mR$-Modul $\\mB$ aus $\\mathsf{M}$ entspricht also homomorph ein $\\mR$-Mod"
+  },
+  {
+   "uid": "P30-07",
+   "german_line": 14969,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Ideale",
+   "base": "Idale"
+  },
+  {
+   "uid": "P30-07",
+   "german_line": 14971,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "teilbar.}.",
+   "base": "teilbar.},"
+  },
+  {
+   "uid": "P30-08",
+   "german_line": 14988,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "5. \\emph{Ist $\\ma:\\mb=\\ma$, so heißt $\\mb$ prim zu $\\ma$.} Ein Ideal $\\mb$ ist a",
+   "base": "5. \\emph{Ist $\\ma:\\mb=\\ma$, so heißt $\\mb$ prim zu $\\ma$.} Ein Ideal $\\mb$ ist a"
+  },
+  {
+   "uid": "P30-08",
+   "german_line": 15006,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Zum Beweis ist zu zeigen: Ist Satz I für ein Ideal $\\mm$ nicht erfüllt, so besit",
+   "base": "Zum Beweis ist zu zeigen: Ist Satz I für ein Ideal $\\mm$ nicht erfüllt, so besit"
+  },
+  {
+   "uid": "P30-09",
+   "german_line": 15036,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Primärkomponenten",
+   "base": "Primärkompouenten"
+  },
+  {
+   "uid": "P30-10",
+   "german_line": 15164,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Durch",
+   "base": "Duch"
+  },
+  {
+   "uid": "P30-13",
+   "german_line": 15550,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "\\emph{durch",
+   "base": "\\emph{dnrch"
+  },
+  {
+   "uid": "P31-03",
+   "german_line": 15700,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "1. \\srcspaced{Ringe endlichen Ranges.} Ist $\\mathfrak A$ ein endlicher $\\mathsf{",
+   "base": "1. \\srcspaced{Ringe endlichen Ranges.} Ist $\\mathfrak A$ ein endlicher $\\mathsf{"
+  },
+  {
+   "uid": "P31-03",
+   "german_line": 15704,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Ring,",
+   "base": "Ring"
+  },
+  {
+   "uid": "P31-04",
+   "german_line": 15761,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Tatsachen,",
+   "base": "Tatsachen"
+  },
+  {
+   "uid": "P31-04",
+   "german_line": 15763,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Rang},",
+   "base": "Rang}"
+  },
+  {
+   "uid": "P31-04",
+   "german_line": 15808,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Da nach § 2, 3. der Darstellung von $\\mR$ als direkter Summe eine solche von $\\b",
+   "base": "Da nach § 2, 3. der Darstellung von $\\mR$ als direkter Summe eine solche von $\\b"
+  },
+  {
+   "uid": "P31-05",
+   "german_line": 15818,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "niedrigsten",
+   "base": "niedrigstens"
+  },
+  {
+   "uid": "P31-05",
+   "german_line": 15856,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "1. \\srcspaced{Zu $\\mR$ homomorphe Matrizenringe.} Sei $\\alpha_1,\\ldots,\\alpha_s$",
+   "base": "1. \\srcspaced{Zu $\\mR$ homomorphe Matrizenringe.} Sei $\\alpha_1,\\ldots,\\alpha_s$"
+  },
+  {
+   "uid": "P31-07",
+   "german_line": 15932,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "enthaltenden",
+   "base": "enthaltenen"
+  },
+  {
+   "uid": "P31-08",
+   "german_line": 16026,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Sei $\\mH$ ein \\emph{Hauptidealring ohne Nullteiler} und \\emph{mit Einheitselemen",
+   "base": "Sei $\\mH$ ein \\emph{Hauptidealring ohne Nullteiler} und \\emph{mit Einheitselemen"
+  },
+  {
+   "uid": "P31-10",
+   "german_line": 16065,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Determinanten,",
+   "base": "Determinanten"
+  },
+  {
+   "uid": "P31-10",
+   "german_line": 16065,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Diskriminantenideals.",
+   "base": "Diskriminantenideals"
+  },
+  {
+   "uid": "P31-10",
+   "german_line": 16069,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "aufgeht.",
+   "base": "aufgeht"
+  },
+  {
+   "uid": "P31-10",
+   "german_line": 16077,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "nur dann",
+   "base": "nur"
+  },
+  {
+   "uid": "P33-01",
+   "german_line": 16276,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Unter der \\emph{Darstellung einer Gruppe} --- in einem vorgegebenen Körper $P$ -",
+   "base": "Unter der \\emph{Darstellung einer Gruppe} --- in einem vorgegebenen Körper $P$ -"
+  },
+  {
+   "uid": "P33-01",
+   "german_line": 16278,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "möglichen",
+   "base": "mögliche"
+  },
+  {
+   "uid": "P33-01",
+   "german_line": 16282,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Eine Gruppe $\\mathfrak{B}$ heisst eine \\emph{Gruppe mit Operatorenbereich}, wenn",
+   "base": "Eine Gruppe $\\mathfrak{B}$ heisst eine \\emph{Gruppe mit Operatorenbereich}, wenn"
+  },
+  {
+   "uid": "P34-06",
+   "german_line": 16965,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "unzerlegbar",
+   "base": "unterlegbar"
+  },
+  {
+   "uid": "P34-09",
+   "german_line": 17540,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "15a) \\srcspaced{Zusatz bei der Korrektur} (14. April 1929). Wie B. L. v. d. Waer",
+   "base": "15a) \\srcspaced{Zusatz bei der Korrektur} (14. April 1929). Wie B. L. v. d. Waer"
+  },
+  {
+   "uid": "P34-10",
+   "german_line": 17595,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "jeden",
+   "base": "jedeen"
+  },
+  {
+   "uid": "P34-10",
+   "german_line": 17676,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Einheitsoperator,",
+   "base": "Einheitsoperater,"
+  },
+  {
+   "uid": "P34-11",
+   "german_line": 17720,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Sei nun $\\Delta$ der Automorphismenkörper dieses einfachen $\\mM$, $\\Lambda$ der ",
+   "base": "Sei nun $\\Delta$ der Automorphismenkörper dieses einfachen $\\mM$, $\\Lambda$ der "
+  },
+  {
+   "uid": "P34-12",
+   "german_line": 17833,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Denn",
+   "base": "Dean"
+  },
+  {
+   "uid": "P34-12",
+   "german_line": 17868,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "auch",
+   "base": "aueh"
+  },
+  {
+   "uid": "P34-15",
+   "german_line": 18278,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Radikal",
+   "base": "Radikel"
+  },
+  {
+   "uid": "P35-03",
+   "german_line": 18490,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Es bedeute $\\mathfrak{o}^*$ den Polynombereich in $u_1,\\ldots,u_r$ mit beliebige",
+   "base": "Es bedeute $\\mathfrak{o}^*$ den Polynombereich in $u_1,\\ldots,u_r$ mit beliebige"
+  },
+  {
+   "uid": "P35-03",
+   "german_line": 18492,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Das wird bewiesen sein, wenn gezeigt ist, dass durch $\\mathfrak{a}^*$ der Homomo",
+   "base": "Das wird bewiesen sein, wenn gezeigt ist, dass durch $a^*$ der Homomorphismus vo"
+  },
+  {
+   "uid": "P35-03",
+   "german_line": 18540,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "In \\S\\,3, 2.\\ sind als Ausnahme-Primideale noch die endlich vielen hinzuzuf\"ugen",
+   "base": "In \\S\\,3, 2.\\ sind als Ausnahme-Primideale noch die endlich vielen hinzuzuf\"ugen"
+  },
+  {
+   "uid": "P38-02",
+   "german_line": 18899,
+   "reason": "manual_not_found",
+   "de_emended": "Sei \\(A\\) eine überall zerfallende Algebra mit einem auflösbaren Zerfällungskörper \\(\\mathsf{K}\\) über \\(\\Omega\\). Sei d",
+   "de_base": "\\emph{Sei \\(A\\)} eine überall zerfallende Algebra mit einem auflösbaren Zerfällungskörper \\(\\mathsf{K}\\) über \\(\\Omega\\)"
+  },
+  {
+   "uid": "P38-02",
+   "german_line": 18941,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Normenrestsymbole,",
+   "base": "Normenrestymbole,"
+  },
+  {
+   "uid": "P38-03",
+   "german_line": 19029,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Relativdiskriminante",
+   "base": "Relativdiskrimiante"
+  },
+  {
+   "uid": "P40-02",
+   "german_line": 19239,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "\\emph{1) Ist \\(\\frR\\) ein Ring mit Einselement, so ist \\(\\frR\\) direkt isomorph ",
+   "base": "\\emph{1) Ist \\(\\frR\\) ein Ring mit Einselement, so ist \\(\\frR\\) direkt isomorph "
+  },
+  {
+   "uid": "P40-04",
+   "german_line": 19344,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "\\srcspaced{Bemerkung.} Die \\(\\frR\\)-, \\(\\frS\\)-Automorphismen bedeuten eine Zuor",
+   "base": "\\srcspaced{Bemerkung.} Die \\(\\frR\\)-, \\(\\frS\\)-Automorphismen bedeuten eine Zuor"
+  },
+  {
+   "uid": "P40-04",
+   "german_line": 19382,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "erzeugt",
+   "base": "erzengt"
+  },
+  {
+   "uid": "P40-06",
+   "german_line": 19473,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "\\textbf{1.} \\srcspaced{Reduzible und irreduzible Einbettung in \\(A_r\\).} Es seie",
+   "base": "\\textbf{1.} \\srcspaced{Reduzible und irreduzible Einbettung in \\(A_r\\).} Es seie"
+  },
+  {
+   "uid": "P40-10",
+   "german_line": 19748,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "\\srcspaced{Definitionen:} Sei \\(S\\) hyperkomplex über \\(\\mathsf{P}\\). Ein (kommu",
+   "base": "\\srcspaced{Definitionen:} Sei \\(S\\) hyperkomplex über \\(\\mathsf{P}\\). Ein (kommu"
+  },
+  {
+   "uid": "P40-10",
+   "german_line": 19763,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "vollständig",
+   "base": "vvllständig"
+  },
+  {
+   "uid": "P41-01",
+   "german_line": 19800,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Und zwar spreche ich auch schon diesen Satz als Satz über innere Automorphismen ",
+   "base": "Und zwar spreche ich auch schon diesen Satz als Satz über innere Automorphismen "
+  },
+  {
+   "uid": "P41-01",
+   "german_line": 19829,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Bezeichnung",
+   "base": "Bezeichnnng"
+  },
+  {
+   "uid": "P41-03",
+   "german_line": 19888,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Substitution",
+   "base": "Substitutinn"
+  },
+  {
+   "uid": "P41-03",
+   "german_line": 19932,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Da aber, wenn \\(K_{\\mathfrak P}/k_{\\mathfrak p}\\) unverzweigt, alle Einheiten No",
+   "base": "Da aber, wenn \\(K_{\\mathfrak P}/k_{\\mathfrak p}\\) unverzweigt, alle Einheiten No"
+  },
+  {
+   "uid": "P42-01",
+   "german_line": 19950,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "In dem einfachsten Fall der zerfallenden verschränkten Produkte\\srcfn{1}{Die The",
+   "base": "In dem einfachsten Fall der zerfallenden verschränkten Produkte\\srcfn{1}{Die The"
+  },
+  {
+   "uid": "P42-01",
+   "german_line": 20009,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "vorerst:",
+   "base": "vorerst."
+  },
+  {
+   "uid": "P42-02",
+   "german_line": 20020,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "definiert.",
+   "base": "definiert"
+  },
+  {
+   "uid": "P42-02",
+   "german_line": 20020,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "heisst",
+   "base": "heist"
+  },
+  {
+   "uid": "P42-02",
+   "german_line": 20038,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "bleiben",
+   "base": "bleiden"
+  },
+  {
+   "uid": "P42-02",
+   "german_line": 20038,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "weiter",
+   "base": "weiter,"
+  },
+  {
+   "uid": "P42-02",
+   "german_line": 20057,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Die Beweise beruhen auf dem Uebergang zu den einzelnen Stellen, und zwar genügt ",
+   "base": "Die Beweise beruhen auf dem Uebergang zu den einzelnen Stellen, und zwar genügt "
+  },
+  {
+   "uid": "P43-04",
+   "german_line": 20325,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "wobei die $t_{i_\\nu}$ alle Systeme je endlich vieler Elemente der unabhängigen B",
+   "base": "wobei die $t_{i_r}$ alle Systeme je endlich vieler Elemente der unabhängigen Bas"
+  },
+  {
+   "uid": "P43-09",
+   "german_line": 20783,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "wonach durch Koeffizientenvergleich sich $C_\\lambda=\\mathrm{Sp}(cT_\\lambda)$ erg",
+   "base": "wonach durch Koeffizientenvergleich sich $C_\\lambda=\\mathrm{Sp}(cT_\\lambda)$ erg"
+  },
+  {
+   "uid": "P43-10",
+   "german_line": 20920,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Es bestehe nun eine Fundamentalgleichung; d. h. $e,U,\\ldots,U^{n-1}$ sollen eine",
+   "base": "Es bestehe nun eine Fundamentalgleichung; d. h. $e,U,\\ldots,U^{n-1}$ sollen eine"
+  },
+  {
+   "uid": "P43-10",
+   "german_line": 20924,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "ganzen",
+   "base": "ganze"
+  },
+  {
+   "uid": "P44-02",
+   "german_line": 21143,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Multiplikation",
+   "base": "Multiplikationen"
+  },
+  {
+   "uid": "P44-02",
+   "german_line": 21160,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Jetzt nehme man irgendeine Basis \\(x_1,\\ldots,x_n\\) von \\(\\mathfrak M\\). Die dur",
+   "base": "Jetzt nehme man irgendeine Basis von \\(x_1,\\ldots,x_n\\) von \\(\\mathfrak M\\). Die"
+  },
+  {
+   "uid": "P44-03",
+   "german_line": 21266,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "dadurch eine reziproke Darstellung von \\(\\mathfrak{o}\\) in \\(\\mathsf T^*\\) erzeu",
+   "base": "dadurch eine reziproke Darstellung von \\(\\mathfrak D\\) in \\(\\mathsf T^*\\) erzeug"
+  },
+  {
+   "uid": "P44-04",
+   "german_line": 21425,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Die Elemente \\(S_i\\) der galoisschen Gruppe \\(\\mathfrak G\\) von \\(\\mathsf Z\\) si",
+   "base": "Die Elemente von \\(S_i\\) der galoisschen Gruppe \\(\\mathfrak G\\) von \\(Z\\) sind d"
+  },
+  {
+   "uid": "P44-07",
+   "german_line": 21890,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Elemente",
+   "base": "Element"
+  },
+  {
+   "uid": "P44-08",
+   "german_line": 22103,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Der Quotient \\(t\\) ist leicht zu bestimmen, da \\(r\\) der Rang eines einzelnen Li",
+   "base": "Der Quotient t ist leicht zu bestimmen, da \\(r\\) der Rang eines einzelnen Linksi"
+  },
+  {
+   "uid": "P44-10",
+   "german_line": 22221,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Es gibt also einen zu \\(\\mathfrak T\\) isomorphen Teilkörper \\(\\overline{\\mathfra",
+   "base": "Es gibt also einen zu \\(\\mathfrak T\\) isomorphen Teilkörper \\(\\overline{\\mathfra"
+  },
+  {
+   "uid": "P44-11",
+   "german_line": 22355,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Es muß jetzt nur noch bewiesen werden, daß die durch die \\(\\mathsf K e_i^{(\\nu)}",
+   "base": "Es muß jetzt nur noch bewiesen werden, daß die durch die \\(\\mathsf K e_i^{(\\nu)}"
+  },
+  {
+   "uid": "P44-11",
+   "german_line": 22365,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Von jetzt ab schließen wir genau so wie auf Seite 10 und auf Seite 16. \\(\\mathsf",
+   "base": "Von jetzt ab schließen wir genau so wie auf Seite 10 und auf Seite 16. \\(\\mathsf"
+  },
+  {
+   "uid": "P44-13",
+   "german_line": 22514,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Zu jedem Indexpaar \\((\\nu,\\mu)\\) gibt es mindestens ein konjugiertes Paar \\(S(\\n",
+   "base": "Zu jedem Indexparr \\((\\nu,\\mu)\\) gibt es mindestens ein konjugiertes Paar \\(S(\\n"
+  },
+  {
+   "uid": "P44-17",
+   "german_line": 23162,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "\\emph{assoziiert}",
+   "base": "\\emph{assoziiert},"
+  },
+  {
+   "uid": "P44-18",
+   "german_line": 23342,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "Folglich",
+   "base": "Foglich"
+  },
+  {
+   "uid": "P44-21",
+   "german_line": 23642,
+   "reason": "german_prose_typo_or_non_unique(cnt=0)",
+   "emended": "\\noindent\\emph{Beweis.} Der erste Teil ist klar, da aus \\(u^{-1}zu=z^S\\) folgt \\",
+   "base": "\\noindent\\emph{Beweis.} Der erste Teil ist klar, da aus \\(u^{-1}zu=z^S\\) folgt \\"
+  }
+ ]
+}
