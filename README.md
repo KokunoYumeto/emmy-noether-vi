@@ -6,6 +6,12 @@ Bản dịch tiếng Việt đầy đủ tuyển tập các công trình toán h
 
 > **AI-translated by Gemini 4 Neon (Google) at extra high effort, under the coordination of Floris Alderliefste.**
 
+[Bản dịch theo từng đoạn bằng LaTeX (ZIP)](working-texts/noether-vi.zip) · [Đối chiếu các bản](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions)
+
+257 phần của bản dịch, gồm cả thư mục, được sắp theo thứ tự văn bản tiếng Đức. Mỗi mục ghi rõ các dòng tương ứng trong bản tiếng Đức đã hiệu đính. Hai bản PDF, mỗi bản 436 trang, có toàn văn để đọc.
+
+Kurt Hentzelt là tác giả bài 22 do Emmy Noether biên tập. B. L. van der Waerden ghi lại bài giảng của Noether ở bài 34. Max Deuring ghi lại loạt bài giảng năm 1929/30. Quyền tác giả đối với từng phần cần được xem xét riêng.
+
 ## Nội dung và tệp tải xuống (Contents and downloads)
 
 Ấn bản gồm hai lớp văn bản song hành, mỗi lớp cung cấp tệp PDF hoàn chỉnh, một tệp LaTeX đơn tự biên dịch được bằng `lualatex`, và một tệp ZIP chứa mã nguồn chia mô-đun theo từng công trình cùng kịch bản dựng:
@@ -44,6 +50,6 @@ Danh sách mã kiểm tra toàn vẹn: [07-noether-vi-SHA256SUMS.txt](https://gi
 
 ## Quyền sở hữu trí tuệ (Rights)
 
-Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors (W. Schmeidler, R. Brauer, H. Hasse) are not covered by this statement; their rights remain with their authors or heirs. Distribution for free non-commercial educational use rests on a presumption of no objection, with no new blanket licence.
+Noether’s own texts published in her lifetime are out of copyright under the usual EU term. In the United States, publications through 1930 are in the public domain. Later publications require individual assessment and may carry a 95-year term. To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors (W. Schmeidler, R. Brauer, H. Hasse) are not covered by this statement; their rights remain with their authors or heirs. Distribution for free non-commercial educational use rests on a presumption of no objection, with no new blanket licence.
 
 See [`RIGHTS.md`](RIGHTS.md) and [`LICENSE`](LICENSE). Rights holders may object via [GitHub issues](https://github.com/KokunoYumeto/emmy-noether-vi/issues/new) and the affected material will be removed promptly. Earlier partial trial (3 pages of Paper 1, 24 October 2026): [`modern-latex-manuscripts/editions/noether/2026-10-24/vi`](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/noether/2026-10-24/vi).
