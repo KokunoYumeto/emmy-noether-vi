@@ -14,7 +14,7 @@ import sys
 import time
 import unicodedata
 
-ROOT = pathlib.Path(r"C:\Users\Floris\Documents_bulk\noether_id_tr_vi_20261217")
+ROOT = pathlib.Path(r"noether_id_tr_vi_20261217")
 UNITS_DIR = ROOT / "units"
 OUT_DIR = ROOT / "out" / "vi"
 UNITS_JSON = ROOT / "units.json"
@@ -23,7 +23,7 @@ CHECK_EVENTS_TSV = ROOT / "CHECK_EVENTS.tsv"
 OPEN_DECISIONS_MD = ROOT / "OPEN_DECISIONS.md"
 GLOSSARY_TSV = ROOT / "GLOSSARY_vi.tsv"
 
-HUB = pathlib.Path(r"C:\Users\Floris\Documents\noether_hub_20261025")
+HUB = pathlib.Path(r"noether_hub_20261025")
 REF_EDITIONS = [
     HUB / "r12/releases/en/05-noether-en-emendations.tex",
     HUB / "r12/releases/fr/05-noether-fr-emendations.tex",

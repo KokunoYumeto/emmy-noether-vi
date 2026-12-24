@@ -8,19 +8,19 @@
 Translate **all 257 German units (`P01-01` through `BK-01`, 2,148,596 German characters)** of Emmy Noether's collected mathematical works faithfully and completely from German into academic Vietnamese (`vi`), in the order of `units.json`, verifying every unit by script and re-reading every length-ratio outlier against the German until all 257 units have `state = checked`.
 
 - **Working root (write ONLY the exact deliverables listed below inside this directory; never create copies of units, before/after backups, receipts, or extra files here):**
-  `C:\Users\Floris\Documents_bulk\noether_id_tr_vi_20261217\`
+  `noether_id_tr_vi_20261217\`
 - **Source German units (read-only; never edit):**
-  - `C:\Users\Floris\Documents_bulk\noether_id_tr_vi_20261217\units\<uid>.de.tex` (257 units, emended German release `noether-de-2026-10-26`)
-  - `C:\Users\Floris\Documents_bulk\noether_id_tr_vi_20261217\units.json` (authoritative unit order, paper numbers, and line ranges)
+  - `noether_id_tr_vi_20261217\units\<uid>.de.tex` (257 units, emended German release `noether-de-2026-10-26`)
+  - `noether_id_tr_vi_20261217\units.json` (authoritative unit order, paper numbers, and line ranges)
 - **Pre-built Vietnamese glossary (enforce consistently across every unit):**
-  - `C:\Users\Floris\Documents_bulk\noether_id_tr_vi_20261217\GLOSSARY_vi.tsv` (3 columns: `German`, `Vietnamese`, `Source_or_Reason`)
+  - `noether_id_tr_vi_20261217\GLOSSARY_vi.tsv` (3 columns: `German`, `Vietnamese`, `Source_or_Reason`)
 - **Reference editions (read-only):**
-  - English reference edition (showing how LaTeX structure, titles of cited works, and back matter are kept): `C:\Users\Floris\Documents\noether_hub_20261025\r12\releases\en\05-noether-en-emendations.tex`
-  - Earlier Vietnamese trial (terminology reference only — NEVER copy as text; translate fresh from German throughout): `C:\Users\Floris\Documents\noether_hub_20261025\r8\partial_build\vi-current\`
+  - English reference edition (showing how LaTeX structure, titles of cited works, and back matter are kept): `noether_hub_20261025\r12\releases\en\05-noether-en-emendations.tex`
+  - Earlier Vietnamese trial (terminology reference only — NEVER copy as text; translate fresh from German throughout): `noether_hub_20261025\r8\partial_build\vi-current\`
 - **Shared verification script (read-only helper outside the working root):**
-  - `C:\Users\Floris\.gemini\antigravity\brain\460b80be-adc1-4e5d-8313-c6954b3245e4\scratch\verify_vi.py`
-  - Run `python -I -B C:\Users\Floris\.gemini\antigravity\brain\460b80be-adc1-4e5d-8313-c6954b3245e4\scratch\verify_vi.py <uid>` (without `--record` inside workers) to verify all five required checks before reporting a unit done.
-- **Exact outputs (and ONLY these in `C:\Users\Floris\Documents_bulk\noether_id_tr_vi_20261217\`):**
+  - `scratch\verify_vi.py`
+  - Run `python -I -B scratch\verify_vi.py <uid>` (without `--record` inside workers) to verify all five required checks before reporting a unit done.
+- **Exact outputs (and ONLY these in `noether_id_tr_vi_20261217\`):**
   1. `out\vi\<uid>.vi.tex` for all 257 units (`P01-01` through `BK-01`)
   2. `GLOSSARY_vi.tsv`
   3. `PROGRESS_vi.tsv` (columns: `uid`, `state` [`checked` or `redoing` ONLY], `math_equal`, `structure_ok`, `german_left_count`, `unicode_math_count`, `length_ratio_vs_lang`, `date`)
@@ -52,8 +52,8 @@ Each worker makes **few, large tool calls**: read `GLOSSARY_vi.tsv` once in full
 4. For every unit whose length ratio stands far from the Vietnamese median ratio (outside `[0.80 * med, 1.22 * med]` for `de_letters >= 200`), dispatch or execute a full line-by-line re-read against `units/<uid>.de.tex`, redo any passage that omits or adds text, re-run the script check, and append a `used and rechecked in this run` row to `CHECK_EVENTS.tsv` (never marking a fast glance as a full re-read; closing FAILURE_MODES row 64).
 5. Enforce global terminology consistency: if any glossary term is refined in `GLOSSARY_vi.tsv`, sweep and update every already-written `.vi.tex` unit, re-verify every touched unit, and log its new check event.
 6. Atomically append all genuine `[vi]` edge cases, missing German bibliography entries, or erroneous German bibliographic data to `OPEN_DECISIONS.md` (one specific note per item, never stock text; closing FAILURE_MODES row 21).
-7. Verify final cleanliness of `C:\Users\Floris\Documents_bulk\noether_id_tr_vi_20261217\`: all 257 `out\vi\<uid>.vi.tex` present and `checked`, zero `redoing` rows, zero extra/temporary/backup/receipt files left behind (closing FAILURE_MODES rows 32 and 92).
-8. Write ONE completion report to `C:\Users\Floris\Documents\TO_SEND\PRO\TELEGRAMS\CLAUDE_MAIN\CLAUDE_MAIN_in_<next>.md` created exclusively (`open(..., "xb")` incrementing on `FileExistsError`), naming `S8`, `"Job 8 (Noether vi, for fork 8d30d9a3)"`, exact counts (257/257 checked, outlier re-reads, bibliography findings, ratio distribution), and the exact credit string below; update the `S8` row in `C:\Users\Floris\Documents\grant_evidence\GEMINI_JOBS_LEDGER_20261217.md` to `DONE`.
+7. Verify final cleanliness of `noether_id_tr_vi_20261217\`: all 257 `out\vi\<uid>.vi.tex` present and `checked`, zero `redoing` rows, zero extra/temporary/backup/receipt files left behind (closing FAILURE_MODES rows 32 and 92).
+8. Write ONE completion report to `TO_SEND\PRO\TELEGRAMS\CLAUDE_MAIN\CLAUDE_MAIN_in_<next>.md` created exclusively (`open(..., "xb")` incrementing on `FileExistsError`), naming `S8`, `"Job 8 (Noether vi, for fork 8d30d9a3)"`, exact counts (257/257 checked, outlier re-reads, bibliography findings, ratio distribution), and the exact credit string below; update the `S8` row in `grant_evidence\GEMINI_JOBS_LEDGER_20261217.md` to `DONE`.
 
 ## Credit line (exact string required everywhere; closing FAILURE_MODES rows 30, 57, 61, 94)
 In every `CHECK_EVENTS.tsv` `who` column written for units translated or re-read by this swarm, and in the final report, use the exact string:

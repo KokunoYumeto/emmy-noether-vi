@@ -24,20 +24,20 @@ import zipfile
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-ROOT = pathlib.Path(r"C:\Users\Floris\Documents_bulk\noether_id_tr_vi_20261217")
+ROOT = pathlib.Path(r"noether_id_tr_vi_20261217")
 UNITS_JSON = ROOT / "units.json"
 OUT_VI = ROOT / "out" / "vi"
 GLOSSARY = ROOT / "GLOSSARY_vi.tsv"
 
-HUB = pathlib.Path(r"C:\Users\Floris\Documents\noether_hub_20261025")
+HUB = pathlib.Path(r"noether_hub_20261025")
 BASE_DE = HUB / "r8/de_release/02-noether-de-base.tex"
 EMEND_DE = HUB / "r8/de_release/05-noether-de-emendations.tex"
-EN_EMEND = pathlib.Path(r"C:\Users\Floris\Documents_bulk\noether_hexagon_20261215\retranslation_20261216\editions\en\05-noether-en-emendations.tex")
+EN_EMEND = pathlib.Path(r"noether_hexagon_20261215\retranslation_20261216\editions\en\05-noether-en-emendations.tex")
 
-sys.path.insert(0, r"C:\Users\Floris\Documents_bulk\noether_hexagon_20261215\retranslation_20261216")
+sys.path.insert(0, r"noether_hexagon_20261215\retranslation_20261216")
 import rt  # noqa: E402
 
-STAGE = pathlib.Path(r"C:\Users\Floris\Documents_bulk\noether_vi_release_20261217")
+STAGE = pathlib.Path(r"noether_vi_release_20261217")
 BODY_LINE = 376
 FONT_SWITCH_P44 = r"\IfFontExistsTF{FreeSerif}{\fontspec[Ligatures=TeX]{FreeSerif}}{\fontspec[Ligatures=TeX]{Latin Modern Roman}}"
 NL = "\n"

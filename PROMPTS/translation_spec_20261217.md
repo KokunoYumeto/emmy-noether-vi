@@ -4,11 +4,11 @@ Excerpted from the task specification written by Claude Opus 5.5 (Anthropic) at 
 
 ## The material
 
-Everything is in `C:\Users\Floris\Documents_bulk\noether_id_tr_vi_20261217\`.
+Everything is in `noether_id_tr_vi_20261217\`.
 - `units/<uid>.de.tex`: the German, cut at paragraph ends into 257 units (`P01-01` to `P45-..`, then `BK-01`), 2,148,596 characters in all. The text is the German release noether-de-2026-10-26 with its misprints corrected (`05-noether-de-emendations.tex`). `units.json` gives each unit's work, paper and lines.
 - 199 of the units belong to the works in the Hexagon deposit: Papers 1-43 except 17, 32, 34 and 38, and the back matter (the bibliography and the lists). The other 58 belong to the six works that are on GitHub only: Papers 17, 32, 34 and 38, the lectures of 1929/30 (`P44`), and Kapferer's paper with its supplement (`P45`). Every unit is part of the job, because the GitHub editions carry every work.
-- The earlier trials are not used as text. They are Indonesian Paper 36 and the opening of Paper 6, Turkish Paper 36, and Vietnamese Paper 1, in `C:\Users\Floris\Documents\noether_hub_20261025\r8\partial_build\{id,tr,vi}-current\`. Read them for terms if they help; the new editions are translated from the German throughout.
-- How a finished translation of ours keeps the German's LaTeX: the English edition, `C:\Users\Floris\Documents\noether_hub_20261025\r12\releases\en\05-noether-en-emendations.tex`.
+- The earlier trials are not used as text. They are Indonesian Paper 36 and the opening of Paper 6, Turkish Paper 36, and Vietnamese Paper 1, in `noether_hub_20261025\r8\partial_build\{id,tr,vi}-current\`. Read them for terms if they help; the new editions are translated from the German throughout.
+- How a finished translation of ours keeps the German's LaTeX: the English edition, `noether_hub_20261025\r12\releases\en\05-noether-en-emendations.tex`.
 
 ## The task
 
